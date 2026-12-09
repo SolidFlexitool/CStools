@@ -1211,6 +1211,12 @@
     "category": "Skin, Subcutaneous and Accessory Structures",
     "subCategory": "Destruction, Malignant Lesions, Any Method"
   },
+  "17304": {
+    "description": "Chemosurgery (Moh's micrographic technique), including removal of all gross tumor, surgical excision of tissue specimens, mapping, color coding of specimens, microscopic examination of specimens by the surgeon, and complete histopathologic preparation; first stage, fresh tissue technique, up to 5 specimens",
+    "unit": 30,
+    "category": "Skin, Subcutaneous and Accessory Structures",
+    "subCategory": "Moh's Micrographic Surgery"
+  },
   "19000": {
     "description": "Puncture aspiration of cyst of breast;",
     "unit": 10,
@@ -3149,6 +3155,12 @@
     "category": "Shoulder",
     "subCategory": "Repair, Revision, and/or Reconstruction"
   },
+  "23400": {
+    "description": "Scapulopexy (e.g., Sprengel's deformity or for paralysis)",
+    "unit": 180,
+    "category": "Shoulder",
+    "subCategory": "Repair, Revision, and/or Reconstruction"
+  },
   "23405": {
     "description": "Tenomyotomy, shoulder area; single",
     "unit": 110,
@@ -4007,7 +4019,7 @@
     "category": "Humerus (Upper Arm) and Elbow",
     "subCategory": "Amputation"
   },
-    "25000": {
+  "25000": {
     "description": "Tendon sheath incision; at radial styloid (e.g., for deQuervain's disease)",
     "unit": 60,
     "category": "Forearm and Wrist",
@@ -4841,6 +4853,12 @@
     "category": "Hands and Fingers",
     "subCategory": "Incision"
   },
+  "26040": {
+    "description": "Fasciotomy, palmar, for Dupuytren's contracture; percutaneous",
+    "unit": 80,
+    "category": "Hands and Fingers",
+    "subCategory": "Incision"
+  },
   "26045": {
     "description": "open, partial",
     "unit": 80,
@@ -5051,9 +5069,21 @@
     "category": "Hands and Fingers",
     "subCategory": "Excision"
   },
+  "26350": {
+    "description": "Flexor tendon repair or advancement, single, not in \"no man's land\", primary or secondary w/o free graft, each tendon",
+    "unit": 80,
+    "category": "Hands and Fingers",
+    "subCategory": "Repair, Revision, and/or Reconstruction"
+  },
   "26352": {
     "description": "secondary w/ free graft (includes obtaining graft), each tendon",
     "unit": 60,
+    "category": "Hands and Fingers",
+    "subCategory": "Repair, Revision, and/or Reconstruction"
+  },
+  "26356": {
+    "description": "Flexor tendon repair or advancement, single, in \"no man's land\"; primary, each tendon",
+    "unit": 45,
     "category": "Hands and Fingers",
     "subCategory": "Repair, Revision, and/or Reconstruction"
   },
@@ -5299,7 +5329,7 @@
   },
   "26497": {
     "description": "Tendon trasfer to restore intrinsic function; ring and small finger",
-    "unit": 41,
+    "unit": 42,
     "category": "Hands and Fingers",
     "subCategory": "Repair, Revision, and/or Reconstruction"
   },
@@ -6482,6 +6512,12 @@
   "27340": {
     "description": "Excision, prepatellar bursa",
     "unit": 90,
+    "category": "Femur (Thigh Region) and Knee Joint",
+    "subCategory": "Excision"
+  },
+  "27345": {
+    "description": "Excision of synovial cyst of popliteal space (Baker's cyst)",
+    "unit": 120,
     "category": "Femur (Thigh Region) and Knee Joint",
     "subCategory": "Excision"
   },
@@ -9884,8 +9920,8 @@
   "31717": {
     "description": "Catheterization w/ bronchial brush biopsy",
     "unit": 150,
-    "category": "nan",
-    "subCategory": "nan"
+    "category": "Trachea and Bronchi",
+    "subCategory": "Introduction"
   },
   "31750": {
     "description": "Tracheoplasty; cervical",
@@ -10427,6 +10463,1188 @@
     "category": "Lungs and Pleura",
     "subCategory": "Surgical Collapse Therapy; Thoracoplasty"
   },
+  "33010": {
+    "description": "Pericardiocentesis",
+    "unit": 30,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33015": {
+    "description": "Tube pericardiostomy",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33020": {
+    "description": "Pericardiotomy for removal of clot or foreign body (primary procedure)",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33025": {
+    "description": "Creation of pericardial window or partial resection for drainage",
+    "unit": 175,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33030": {
+    "description": "Pericardiectomy, subtotal or complete; w/o cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33031": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33050": {
+    "description": "Excision of pericardial cyst or tumor",
+    "unit": 250,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pericardium"
+  },
+  "33120": {
+    "description": "Excision of intracardiac tumor, resection w/ cardiopulmonary bypass",
+    "unit": 475,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Tumor"
+  },
+  "33130": {
+    "description": "Resection of external cardiac tumor",
+    "unit": 275,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Tumor"
+  },
+  "33200": {
+    "description": "Insertion of permanent pacemaker w/ epicardial electrode(s); by thoracotomy",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33201": {
+    "description": "by xiphoid approach",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33206": {
+    "description": "Insertion or replacement of permanent pacemaker w/ transvenous electrode(s); atrial",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33207": {
+    "description": "ventricular",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33208": {
+    "description": "atrial and ventricular",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33210": {
+    "description": "Insertion or placement of temporary transvenous single chamber cardiac electrodes",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33211": {
+    "description": "Insertion or replacement of temporary transvenous dual chamber cardiac electrodes",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33212": {
+    "description": "Insertion or replacement of pacemaker pulse generator only; single chamber",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33213": {
+    "description": "dual chamber",
+    "unit": 75,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33214": {
+    "description": "Upgrade of implanted pacemaker system, conversion of single chamber system to dual chamber system (includes removal of previously placed pulse generator, testing of existing lead, insertion of new lead, insertion of new pulse generator)",
+    "unit": 175,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33216": {
+    "description": "Insertion, replacement or repositioning of permanent transvenous electrode(s) only (15 days or more after initial insertion); single chamber, atrial or ventricular",
+    "unit": 75,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33217": {
+    "description": "dual chamber",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33218": {
+    "description": "Repair of single transvenous electrode for a single chamber, permanent pacemaker or single chamber pacing cardioverter-defibrillator",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33220": {
+    "description": "Repair of two transvenous electrode for a dual chamber, permanent pacemaker or dual chamber pacing cardioverter-defibrillator",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33222": {
+    "description": "Revision or relocation of skin pocket for pacemaker",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33223": {
+    "description": "Revision or relocation of skin pocket for single or dual chamber pacing cardioverter-defibrillator",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33233": {
+    "description": "Removal of transvenous pacemaker pulse generator",
+    "unit": 75,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33234": {
+    "description": "Removal of permanent of transvenous pacemaker electrode(s); single lead system, atrial or ventricular",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33235": {
+    "description": "dual lead chamber",
+    "unit": 175,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33236": {
+    "description": "Removal of permanent epicardial pacemaker and electrodes by thoracotomy; single lead system, atrial or ventricular",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33237": {
+    "description": "dual lead chamber",
+    "unit": 225,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33238": {
+    "description": "Removal of permanent transvenous electrode(s) by thoracotomy",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33240": {
+    "description": "Insertion or replacement of implantable cardioverter-defibrillator pulse generator (AICD)",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33241": {
+    "description": "Removal of implantable cardioverter-defibrillator pulse generator",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33243": {
+    "description": "Removal of implantable cardioverter-defibrillator pulse generator and/or lead system; by thoracotomy",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33244": {
+    "description": "by transvenous extraction",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33245": {
+    "description": "Implantation or replacement of implantable cardioverter-defibrillator pads by thoracotomy, w/ or w/o sensing electrodes;",
+    "unit": 75,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33246": {
+    "description": "w/ insertion of implantable cardioverter-defibrillator pulse generator",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33249": {
+    "description": "w/ insertion of cardio-defibrillator pulse generator",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33250": {
+    "description": "Operative ablation of supraventicular arrhythmogenic focus or pathway (e.g., Wolff-Parkinson-White, A-V node reentry), tract(s) and/or focus (foci); w/o cardiopulmonary bypass",
+    "unit": 225,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33251": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33253": {
+    "description": "Operative incisions and reconstruction of atria for treatment of atrial fibrillation or atrial flutter (e.g., maze procedure)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33261": {
+    "description": "Operative ablation of ventricular arrhythmogenic focus w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pacemaker or Defibrillator"
+  },
+  "33300": {
+    "description": "Repair of cardiac wound; w/o bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33305": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33310": {
+    "description": "Cardiotomy, exploratory (includes removal of foreign body); w/o bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33315": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33320": {
+    "description": "Suture repair of aorta or great vessels; w/o shunt or cardiopulmonary bypass",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33321": {
+    "description": "w/ shunt bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33322": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33330": {
+    "description": "Insertion of graft, aorta or great vessels; w/o shunt, or cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33332": {
+    "description": "w/ shunt bypass",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33335": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Wounds of the Heart and Great Vessels"
+  },
+  "33400": {
+    "description": "Valvuloplasty, aortic valve; open, w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33401": {
+    "description": "open, w/ inflow occlusion",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33403": {
+    "description": "using transventricular dilation, w/ cardiopulmonary bypass",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33404": {
+    "description": "Construction of apica-aortic conduit",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33405": {
+    "description": "Replacement, aortic valve, w/ cardiopulmonary bypass; w/ prosthetic valve other than homograft",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33406": {
+    "description": "w/ homograft valve (freehand)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33411": {
+    "description": "Replacement, aortic valve; w/ aortic annulus enlargement, noncoronary cusp",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33412": {
+    "description": "w/ transventricular aortic annulus enlargement (Konno procedure)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33413": {
+    "description": "w/ translocation of autologous pulmonary valve w/ hemograft repacement of pulmonary valve (Ross procedure)",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33414": {
+    "description": "Repair of left ventricular outflow tract obtruction by patch enlargement of the outflow tract",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33415": {
+    "description": "Resection or incision of subvalvular tissue for discrete subaortic stenosis (e.g., asymmetric septal hypertrophy)",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33416": {
+    "description": "Ventriculomyotomy (-myectomy) for idiopathic hypertrophic subaortic stenosis (e.g., asymmetric septal hypertrophy)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33417": {
+    "description": "Aortoplasty (gusset) for supravalvular stenosis",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Valve"
+  },
+  "33420": {
+    "description": "Valvotomy, mitral valve; closed heart",
+    "unit": 250,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33422": {
+    "description": "open heart, w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33425": {
+    "description": "Valvuloplasty, mitral valve, w/ cardiopulmonary bypass;",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33426": {
+    "description": "w/ prosthetic ring",
+    "unit": 425,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33427": {
+    "description": "radical reconstruction, w/ or w/o ring",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33430": {
+    "description": "Replacement, mitral valve, w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Mitral Valve"
+  },
+  "33460": {
+    "description": "Valvectomy, tricuspid valve, w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Tricuspid Valve"
+  },
+  "33463": {
+    "description": "Valvuloplasty, tricuspid valve; w/o ring insertion",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Tricuspid Valve"
+  },
+  "33464": {
+    "description": "w/ ring insertion",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Tricuspid Valve"
+  },
+  "33465": {
+    "description": "Replacement, tricuspid valve, w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Tricuspid Valve"
+  },
+  "33468": {
+    "description": "Tricuspid valve repositioning and plication for Ebstein anomaly",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Tricuspid Valve"
+  },
+  "33470": {
+    "description": "Valvotomy, pulmonary valve, closed heart; transventricular",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33471": {
+    "description": "via pulmonary artery",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33472": {
+    "description": "Valvotomy, pulmonary valve, open heart; w/ inflow occlusion",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33474": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33475": {
+    "description": "Replacement, pulmonary valve",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33476": {
+    "description": "Right ventricular resection for infundibular stenosis, with or without commisurotomy",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33478": {
+    "description": "Outflow tract augmentation (gusset), w/ or w/o commissurotomy or infundibular resection",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Valve"
+  },
+  "33500": {
+    "description": "Repair of coronary arteriovenous or arteriocardiac chamber fistula; w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33501": {
+    "description": "w/o cardiopulmonary bypass",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33502": {
+    "description": "Repair of anomalous coronary artery; by ligation",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33503": {
+    "description": "by graft, w/o cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33504": {
+    "description": "by graft, w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33505": {
+    "description": "with construction of intrapulmonary artery tunnel (Takeuchi procedure)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33506": {
+    "description": "by translocation from pulmonary artery to aorta",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Artery Anomalies"
+  },
+  "33510": {
+    "description": "Coronary artery bypass, vein only; single coronary venous graft(CABG)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33511": {
+    "description": "two coronary venous grafts",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33512": {
+    "description": "three coronary venous grafts",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33513": {
+    "description": "four coronary venous grafts",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33514": {
+    "description": "five coronary venous grafts",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33516": {
+    "description": "six or more coronary venous grafts",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Venous Grafting Only for Coronary Artery Bypass"
+  },
+  "33517": {
+    "description": "Coronary artery bypass, using venous graft(s) and arterial graft(s); single vein graft (list separately in addition to code for arterial graft) (CABG)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33518": {
+    "description": "two venous grafts (list separately in addition to code for arterial graft)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33519": {
+    "description": "three venous grafts (list separately in addition to code for arterial graft)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33521": {
+    "description": "four venous grafts (list separately in addition to code for arterial graft)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33522": {
+    "description": "five venous grafts (list separately in addition to code for arterial graft)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33523": {
+    "description": "six or more venous grafts (list separately in addition to code for arterial graft)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33530": {
+    "description": "Reoperation, coronary artery bypass procedure or valve procedure, more than one month after original operation (list separately in addition to code for primary procedure)",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Combined Arterial-Venous Grafting for Coronary Bypass"
+  },
+  "33533": {
+    "description": "Coronary artery bypass, using arterial graft(s); single arterial graft(CABG)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33534": {
+    "description": "two coronary arterial grafts",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33535": {
+    "description": "three coronary arterial grafts",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33536": {
+    "description": "four or more coronary arterial grafts",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33542": {
+    "description": "Myocardial resection (e.g., ventricular aneurysmectomy)",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33545": {
+    "description": "Repair of postinfarction ventricular septal defect, w/ or w/o myocardial resection",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Arterial Grafting for Coronary Artery Bypass"
+  },
+  "33572": {
+    "description": "Coronary endarterectomy, open, any method, of left anterior descending, circumflex, or right coronary artery performed in conjuction w/ coronary artery bypass graft procedure, each vessel (list separately in addition to primary procedure)",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Coronary Endarterectomy"
+  },
+  "33600": {
+    "description": "Closure of atrioventricular valve (mitral or tricuspid) by suture or patch",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33602": {
+    "description": "Closure of semilunar valve (aortic or pulmonary) by suture or patch",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33606": {
+    "description": "Anastomosis of pulmonary artery to aorta (Damus-Kaye-Stansel procedure)",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33608": {
+    "description": "Repair of complex cardiac anomaly other than pulmonary atresia with ventricular septal defect by construction or replacemnet of conduit from right or left ventricle to pulmonary artery",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33610": {
+    "description": "Repair of complex cardiac anomalies (e.g., single ventricle with subaortic obstruction) by surgical enlargement of interventricular septal defect",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33611": {
+    "description": "Repair of double outlet right ventricle with intraventricular tunnel repair",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33612": {
+    "description": "with repair of right ventricular outflow tract obstruction",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33615": {
+    "description": "Repair of complex cardiac anomalies (e.g., tricuspid atresia) by closure of atrial septal defect and anastomosis of atria or vena cava to pulmonary artery (simple Fontan procedure)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33617": {
+    "description": "Repair of complex cardiac anomalies (e.g., single ventricle) by modified Fontan procedure",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33619": {
+    "description": "Repair of single ventricle w/ aortic outflow obstruction and aortic arch hypoplasia (hypoplastic left heart syndrome) (e.g., Norwood procedure)",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Single Ventricle and Other Complex Cardiac Anomalies"
+  },
+  "33641": {
+    "description": "Repair atrial septal defect, secundum, w/ cardiopulmonary bypass, w/ or w/o patch",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33645": {
+    "description": "Direct or patch closure, sinus venosus, w/ or w/o anomalous pulmonary venous drainage",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33647": {
+    "description": "Repair of atrial septal defect and ventricular septal defect, w/ direct or patch closure",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33660": {
+    "description": "Repair of incomplete or partial atrioventricular canal (ostium primum atrial septal defect), w/ or w/o atrioventricular valve repair",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33665": {
+    "description": "Repair of intermediate or transitional atrioventricular canal, w/ or w/o atrioventricular valve repair",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33670": {
+    "description": "Repair of complete atrioventricular canal, w/ or w/o prosthetic valve",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33681": {
+    "description": "Closure of ventricular septal defect, w/ or w/o patch;",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33684": {
+    "description": "with pulmonary valvotomy or infundibular resection (acyanotic)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33688": {
+    "description": "with removal of pulmonary artery band, w/ or w/o gusset",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33690": {
+    "description": "Banding of pulmonary artery",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33692": {
+    "description": "Complete repair of tetralogy of Fallot w/o pulmonary atresia;(TOF)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33694": {
+    "description": "with transannular patch",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33697": {
+    "description": "Complete repair of tetralogy of Fallot w/ pulmonary atresia including construction of conduit right ventricle to pulmonary artery and closure of ventricular septal defect",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Septal Defect"
+  },
+  "33702": {
+    "description": "Repair sinus of Valsalva fistula, w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Sinus of Valsalva"
+  },
+  "33710": {
+    "description": "with repair of ventricular septal defect",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Sinus of Valsalva"
+  },
+  "33720": {
+    "description": "Repair sinus of Valsalva aneurysm, with cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Sinus of Valsalva"
+  },
+  "33722": {
+    "description": "Closure of aortico-left ventricular tunnel",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Sinus of Valsalva"
+  },
+  "33730": {
+    "description": "Complete repair of anomalous venous return (supracardiac, intracardiac, or infracardiac types)",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Total Anomalous Pulmonary Venous Drainage"
+  },
+  "33732": {
+    "description": "Repair of cor triatum or supravalvular mitra ring by resection of left atrial membrane",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Total Anomalous Pulmonary Venous Drainage"
+  },
+  "33735": {
+    "description": "Atrial septectomy or septostomy; closed heart (Blalock-Hanlon type operation)",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33736": {
+    "description": "open heart w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33737": {
+    "description": "open heart w/ inflow occlusion",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33750": {
+    "description": "Shunt; subclavian to pulmonary artery (Blalock- Taussig type operation)",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33764": {
+    "description": "central, w/ prosthetic graft",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33766": {
+    "description": "superior vena cava to pulmonary artery for flow to one lung (classical Glenn procedure)",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33767": {
+    "description": "superior vena cava to pulmonary artery for flow to both lungs (bidirectional Glenn procedure)",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Shunting Procedures"
+  },
+  "33770": {
+    "description": "Repair of transposition of great arteries w/ ventricular septal defect and subpulmonary stenosis; w/o surgical enlargement of ventricular septal defect",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33771": {
+    "description": "with surgical enlagement of ventricular septal defect",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33774": {
+    "description": "Repair of transposition of the great arteries, atrial baffle procedure (e.g., Mustard or Senning type) w/ cardiopulmonary bypass",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33775": {
+    "description": "w/ removal of pulmonary band",
+    "unit": 475,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33776": {
+    "description": "w/ closure of ventricular septal defect",
+    "unit": 475,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33777": {
+    "description": "w/ repair of subpulmonic obstruction",
+    "unit": 475,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33778": {
+    "description": "Repair of transposition of the great arteries, aortic pulmonary artery reconstruction (e.g., Jatene type)",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33779": {
+    "description": "w/ removal of pulmonary band",
+    "unit": 525,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33780": {
+    "description": "w/ closure of ventricular septal defect",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33781": {
+    "description": "w/ repair of subpulmonic obstruction",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Transposition of Great Vessels"
+  },
+  "33786": {
+    "description": "Total repair, truncus arteriosus (Rastelli type operation)",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Truncus Arteriosus"
+  },
+  "33788": {
+    "description": "Reimplantation of an anomalous pulmonary artery",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Truncus Arteriosus"
+  },
+  "33800": {
+    "description": "Aortic suspension (aortopexy) for tracheal decompression (e.g., for tracheomalacia)",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33802": {
+    "description": "Division of aberrant vessel (vascular ring)",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33803": {
+    "description": "w/ reanastomosis",
+    "unit": 150,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33814": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33820": {
+    "description": "Repair of patent ductus arteriosus; by ligation",
+    "unit": 175,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33822": {
+    "description": "by division, under 18 years",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33824": {
+    "description": "by division, 18 years and older",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33840": {
+    "description": "Excision of coarctation of aorta, w/ or w/o associated patent ductus arteriosus; w/ direct anastomosis",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33845": {
+    "description": "with graft",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33851": {
+    "description": "repair using either left subclavian artery or prosthetic material as gusset for enlargement",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33852": {
+    "description": "Repair of hypoplastic or interrupted aortic arch using autogenous or prosthetic material; w/o cardiopulmonary bypass",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33853": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Aortic Anomalies"
+  },
+  "33860": {
+    "description": "Ascending aorta graft, w/ cardiopulmonary bypass, w/ or w/o valve suspension;",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33861": {
+    "description": "w/ coronary reconstruction",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33863": {
+    "description": "w/ aortic root replacement using composite prosthesis and coronary reconstruction",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33870": {
+    "description": "Transverse arch graft, w/ cardiopulmonary bypass",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33875": {
+    "description": "Descending thoracic aorta graft, w/ or w/o bypass",
+    "unit": 500,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33877": {
+    "description": "Repair of thoracoabdominal aortic aneurysm w/ graft, w/ or w/o cardiopulmonary bypass",
+    "unit": 600,
+    "category": "Heart and Pericardium",
+    "subCategory": "Thoracic Aortic Aneurysm"
+  },
+  "33910": {
+    "description": "Pulmonary artery embolectomy; w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33915": {
+    "description": "w/o cardiopulmonary bypass",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33916": {
+    "description": "Pulmonary endarterectomy, w/ or w/o embolectomy, w/ cardiopulmonary bypass",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33917": {
+    "description": "Repair of pulmonary artery stenosis by reconstruction w/ patch or graft",
+    "unit": 350,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33918": {
+    "description": "Repair of pulmonary atresia w/ ventricular septal defect, by unifocalization of pulmonary arteries; w/o cardiopulmonary bypass",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33919": {
+    "description": "w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33920": {
+    "description": "Repair of pulmonary atresia w/ ventricular septal defect, by construction or replacement of conduit from right or left ventricle to pulmonary artery",
+    "unit": 450,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33922": {
+    "description": "Transection of pulmonary artery w/ cardiopulmonary bypass",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33924": {
+    "description": "Ligation and takedown of a systemic-to-pulmonary artery shunt, performed in conjuction w/ a congenital heart procedure (List separately in addition to code for primary procedure)",
+    "unit": 100,
+    "category": "Heart and Pericardium",
+    "subCategory": "Pulmonary Artery"
+  },
+  "33930": {
+    "description": "Donor cardiectomy-pneumonectomy, w/ preparation and maintenance of allograft",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Heart/Lung Transplantation"
+  },
+  "33935": {
+    "description": "Heart-lung transplant w/ recipient cardiectomy-pneumonectomy",
+    "unit": 650,
+    "category": "Heart and Pericardium",
+    "subCategory": "Heart/Lung Transplantation"
+  },
+  "33940": {
+    "description": "Donor cardiectomy, w/ preparation and maintenance of allograft",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Heart/Lung Transplantation"
+  },
+  "33945": {
+    "description": "Heart transplant, w/ or w/o recipient cardiectomy",
+    "unit": 650,
+    "category": "Heart and Pericardium",
+    "subCategory": "Heart/Lung Transplantation"
+  },
+  "33970": {
+    "description": "Insertion of intra-aortic balloon assist device through the femoral artery, open approach",
+    "unit": 75,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33971": {
+    "description": "Removal of intra-aortic balloon assist device including repair of femoral artery w/ or w/o graft",
+    "unit": 50,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33973": {
+    "description": "Insertion of intra-aortic balloon assist device through the ascending aorta",
+    "unit": 125,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33974": {
+    "description": "Removal of intra-aortic balloon assist device from the ascending aorta, including repair of the ascending aorta, w/ or w/o graft",
+    "unit": 200,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33975": {
+    "description": "Implantation of ventricular assist device; single ventricle support",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33976": {
+    "description": "biventricular support",
+    "unit": 400,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33977": {
+    "description": "Removal of ventricular assist device; single ventricle support",
+    "unit": 250,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
+  "33978": {
+    "description": "biventricular support",
+    "unit": 300,
+    "category": "Heart and Pericardium",
+    "subCategory": "Cardiac Assist"
+  },
   "34001": {
     "description": "Embolectomy or thrombectomy, w/ or w/o catheter; carotid, subclavian or innominate artery, by neck incision",
     "unit": 175,
@@ -10528,6 +11746,162 @@
     "unit": 200,
     "category": "Arteries and Veins",
     "subCategory": "Venous Reconstruction"
+  },
+  "35001": {
+    "description": "Direct repair of aneurysm, false aneurysm, or excision (partial or total) and graft insertion, w/ or w/o patch graft; for aneurysm and associated occlusive disease, carotid, subclavian artery, by neck incision",
+    "unit": 150,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35002": {
+    "description": "for ruptured aneurysm, carotid, subclavian artery, by neck incision",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35005": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, vertebral artery",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35011": {
+    "description": "for aneurysm and associated occlusive disease, axillary-brachial artery, by arm incision",
+    "unit": 100,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35013": {
+    "description": "for ruptured aneurysm, axillary-brachial artery, by arm incision",
+    "unit": 150,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35021": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, innominate, subclavian artery, by thoracic incision",
+    "unit": 150,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35022": {
+    "description": "for ruptured aneurysm, innominate, subclavian artery, by thoracic insertion",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35045": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, radial or ulnar artery",
+    "unit": 100,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35081": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, abdominal aorta",
+    "unit": 300,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35082": {
+    "description": "for ruptured aneurysm, abdominal aorta",
+    "unit": 350,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35091": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, abdominal aorta involving visceral vessels (mesenteric, celiac, renal)",
+    "unit": 350,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35092": {
+    "description": "for ruptured aneurysm, abdominal aorta involving visceral vessels (mesenteric, celiac, renal)",
+    "unit": 400,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35102": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, abdominal aorta involving iliac vessels (common, hypogastric, external)",
+    "unit": 300,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35103": {
+    "description": "for ruptured aneurysm, abdominal aorta involving iliac vessels (common, hypogastric, external)",
+    "unit": 350,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35111": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, splenic artery",
+    "unit": 300,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35112": {
+    "description": "for ruptured aneurysm, splenic artery",
+    "unit": 350,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35121": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, hepatic, celiac, renal, or mesenteric artery",
+    "unit": 300,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35122": {
+    "description": "for ruptured aneurysm, hepatic, celiac, renal, or mesenteric artery",
+    "unit": 350,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35131": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, iliac artery (common, hypogastric, external)",
+    "unit": 150,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35132": {
+    "description": "for ruptured aneurysm, iliac artery (common, hypogastric, external)",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35141": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, common femoral artery (profunda femoris, superficial femoral)",
+    "unit": 150,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35142": {
+    "description": "for ruptured aneurysm, common femoral artery (profunda femoris, superficial femoral)",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35151": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, popliteal artery",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35152": {
+    "description": "for ruptured aneurysm, popliteal artery",
+    "unit": 250,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35161": {
+    "description": "for aneurysm, false aneurysm, and associated occlusive disease, other arteries",
+    "unit": 200,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
+  },
+  "35162": {
+    "description": "for ruptured aneurysm, other arteries",
+    "unit": 250,
+    "category": "Arteries and Veins",
+    "subCategory": "nan"
   },
   "35180": {
     "description": "Repair, congenital arteriovenous fistula; head and neck",
@@ -10750,6 +12124,48 @@
     "unit": 200,
     "category": "Arteries and Veins",
     "subCategory": "Thromboendarterectomy"
+  },
+  "35450": {
+    "description": "Transluminal balloon angioplasty, open; renal or other visceral artery",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35452": {
+    "description": "aortic",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35454": {
+    "description": "iliac",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35456": {
+    "description": "femoral-popliteal",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35458": {
+    "description": "brachiocephalic trunk or branches, each vessel",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35459": {
+    "description": "tibioperoneal trunk and branches",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
+  },
+  "35460": {
+    "description": "venous",
+    "unit": 125,
+    "category": "Arteries and Veins",
+    "subCategory": "Open"
   },
   "35470": {
     "description": "Transluminal balloon angioplasty, percutaneous; tibioperoneal trunk or branches, each vessel (PTCA)",
@@ -11303,6 +12719,42 @@
     "category": "Arteries and Veins",
     "subCategory": "Exploration"
   },
+  "36010": {
+    "description": "Introduction of catheter, superior or inferior vena cava",
+    "unit": 10,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
+  "36011": {
+    "description": "Selective catheter placement, venous system; first order branch (e.g., renal vein, jugular vein)",
+    "unit": 25,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
+  "36012": {
+    "description": "second order, or more selective, branch (e.g., left adrenal vein, petrosal sinus)",
+    "unit": 30,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
+  "36013": {
+    "description": "Introduction of catheter, right heart or main pulmonary artery",
+    "unit": 30,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
+  "36014": {
+    "description": "Selective catheter placement, left or right pulmonary artery",
+    "unit": 30,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
+  "36015": {
+    "description": "Selective catheter placement, segmental or subsegmental pulmonary artery",
+    "unit": 35,
+    "category": "Arteries and Veins",
+    "subCategory": "Intravenous"
+  },
   "36100": {
     "description": "Introduction of needle or intracatheter, carotid or vertebral artery ",
     "unit": 35,
@@ -11498,7 +12950,7 @@
   "36835": {
     "description": "Insertion of Thomas shunt ",
     "unit": 25,
-    "category": "nan",
+    "category": "Arteries and Veins",
     "subCategory": "Intervascular Cannulization or Shunt"
   },
   "37140": {
@@ -11905,6 +13357,12 @@
   },
   "38747": {
     "description": "Abdominal lymphadenectomy, regional, including celiac, para-aortic and venal caval nodes",
+    "unit": 150,
+    "category": "Lymph Nodes and Lymphatic Channels",
+    "subCategory": "Radical Lymphadenectomy  (Radical Resection of Lymph Nodes)"
+  },
+  "38760": {
+    "description": "Inguinofemoral lymphadenectomy, superficial, including Cloquet's node",
     "unit": 150,
     "category": "Lymph Nodes and Lymphatic Channels",
     "subCategory": "Radical Lymphadenectomy  (Radical Resection of Lymph Nodes)"
@@ -12709,6 +14167,12 @@
   },
   "42509": {
     "description": "w/ excision of both submandibular glands",
+    "unit": 100,
+    "category": "Salivary Gland and Ducts",
+    "subCategory": "Repair"
+  },
+  "42510": {
+    "description": "w/ ligation of both submandibular (Wharton's) ducts",
     "unit": 100,
     "category": "Salivary Gland and Ducts",
     "subCategory": "Repair"
@@ -14195,6 +15659,24 @@
     "category": "Intestines (Except Rectum)",
     "subCategory": "Repair"
   },
+  "44800": {
+    "description": "Excision of Meckel's diverticulum (diverticulectomy) or omphalomesenteric duct",
+    "unit": 100,
+    "category": "Meckel's Diverticulum and the Mesentery",
+    "subCategory": "Excision"
+  },
+  "44820": {
+    "description": "Excision of lesion of mesentery",
+    "unit": 100,
+    "category": "Meckel's Diverticulum and the Mesentery",
+    "subCategory": "Excision"
+  },
+  "44850": {
+    "description": "Suture of mesentery",
+    "unit": 80,
+    "category": "Meckel's Diverticulum and the Mesentery",
+    "subCategory": "Suture"
+  },
   "44900": {
     "description": "Incision and drainage of appendiceal abscess, transabdominal",
     "unit": 60,
@@ -14210,7 +15692,7 @@
   "44960": {
     "description": "for ruptured appendix w/ abscess or generalized peritonitis",
     "unit": 150,
-    "category": "nan",
+    "category": "Appendix",
     "subCategory": "Excision"
   },
   "44970": {
@@ -14234,7 +15716,7 @@
   "45020": {
     "description": "Incision and drainage of deep supralevator, pelvirectal, or retrorectal abscess",
     "unit": 200,
-    "category": "nan",
+    "category": "Rectum",
     "subCategory": "Incision"
   },
   "45100": {
@@ -15635,6 +17117,12 @@
     "category": "Abdomen, Peritoneum, and Omentum",
     "subCategory": "Excision, Destruction"
   },
+  "49220": {
+    "description": "Staging celiotomy (laparotomy) for Hodgkin's disease or lymphoma (includes splenectomy, needle or open biopsies of both liver lobes, possibly also removal of abdominal nodes, abdominal node and/or bone marrow biopsies, ovarian repositioning)",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Excision, Destruction"
+  },
   "49250": {
     "description": "Umbilectomy, omphalectomy, excision of umbilicus ",
     "unit": 50,
@@ -15682,6 +17170,252 @@
     "unit": 100,
     "category": "Abdomen, Peritoneum, and Omentum",
     "subCategory": "Introduction, Revision, and/or Removal"
+  },
+  "49495": {
+    "description": "Repair initial inguinal hernia, under age 6 months, w/ or w/o hydrocelectomy; reducible",
+    "unit": 80,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49496": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49497": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49500": {
+    "description": "Repair initial inguinal hernia, age 6 months to under 5 years, w/ or w/o hydrocelectomy; reducible",
+    "unit": 80,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49501": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49502": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49505": {
+    "description": "Repair initial inguinal hernia, age 5 years or over; reducible",
+    "unit": 80,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49507": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49509": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49520": {
+    "description": "Repair recurrent inguinal hernia, any age; reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49521": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49522": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49525": {
+    "description": "Repair inguinal hernia, sliding, any age",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49540": {
+    "description": "Repair lumbar hernia",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49550": {
+    "description": "Repair initial femoral hernia, any age, reducible;",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49553": {
+    "description": "incarcerated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49554": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49555": {
+    "description": "Repair recurrent femoral hernia; reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49557": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49558": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49560": {
+    "description": "Repair initial incisional hernia; reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49561": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49562": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49565": {
+    "description": "Repair recurrent incisional hernia; reducible",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49566": {
+    "description": "incarcerated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49567": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49570": {
+    "description": "Repair epigastric hernia (e.g., preperitoneal fat); reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49572": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49573": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49580": {
+    "description": "Repair umbilical hernia, under age 5 years; reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49582": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49583": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49585": {
+    "description": "Repair umbilical hernia, age 5 years or over; reducible",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49587": {
+    "description": "incarcerated",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49588": {
+    "description": "strangulated",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49590": {
+    "description": "Repair spigelian hernia",
+    "unit": 100,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49600": {
+    "description": "Repair of small omphalocele,  w/ primary closure",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49605": {
+    "description": "Repair large omphalocele or gastroschisis; w/ or w/o prosthesis",
+    "unit": 250,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49606": {
+    "description": "w/ removal of prosthesis, final reduction and closure, in operating room",
+    "unit": 200,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49610": {
+    "description": "Repair of omphalocele (Gross type operation); first stage",
+    "unit": 150,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
+  },
+  "49611": {
+    "description": "second stage",
+    "unit": 200,
+    "category": "Abdomen, Peritoneum, and Omentum",
+    "subCategory": "Hernioplasty, Herniorrhaphy, Herniotomy"
   },
   "49650": {
     "description": "Laparoscopy, surgical; repair of initial inguinal hernia (LAP HERNIA)",
@@ -15997,6 +17731,12 @@
   },
   "50544": {
     "description": "pyeloplasty ",
+    "unit": 180,
+    "category": "Urinary System - Kidney",
+    "subCategory": "Laparoscopy"
+  },
+  "50545": {
+    "description": "radical nephrectomy (includes removal of Gerota's fascia and surrounding fatty tissue, removal of regional lymph nodes and adrenalectomy)",
     "unit": 180,
     "category": "Urinary System - Kidney",
     "subCategory": "Laparoscopy"
@@ -16679,6 +18419,144 @@
     "category": "Bladder",
     "subCategory": "Endoscopy - Cystoscopy, Urethroscopy, Cystourethroscopy"
   },
+  "52204": {
+    "description": "Cystourethroscopy, w/ biopsy",
+    "unit": 60,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52214": {
+    "description": "Cystourethroscopy, w/ fulguration (including cryosurgery or laser surgery) of trigone, bladder neck, prostatic fossa, urethra, or periurethral glands",
+    "unit": 70,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52224": {
+    "description": "Cystourethroscopy, w/ fulguration (including cryosurgery or laser surgery) or treatment of MINOR (less than 0.5 cm) lesion(s) w/ or w/o biopsy",
+    "unit": 70,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52234": {
+    "description": "Cystourethroscopy, w/ fulguration (including cryosurgery or laser surgery) and/or resection of; SMALL bladder tumor(s) (0.5 cm to 2.0 cm) (TURBT)",
+    "unit": 120,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52235": {
+    "description": "MEDIUM bladder tumor(s) (2.0 to 5.0 cm)",
+    "unit": 135,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52240": {
+    "description": "LARGE bladder tumor(s)",
+    "unit": 150,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52250": {
+    "description": "Cystourethroscopy w/ insertionof radioactive substance, w/ or w/o biopsy or fulguration",
+    "unit": 160,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52260": {
+    "description": "Cystourethroscopy, w/ dilation of bladder for insterstitial cystitis; general or conduction (spinal) anesthesia",
+    "unit": 70,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52265": {
+    "description": "local anesthesia",
+    "unit": 30,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52270": {
+    "description": "Cystourethroscopy, w/ internal urethrotomy; female",
+    "unit": 75,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52275": {
+    "description": "male",
+    "unit": 75,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52276": {
+    "description": "Cystourethroscopy w/ direct vision internal urethrotomy",
+    "unit": 85,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52277": {
+    "description": "Cystourethroscopy, w/ resection of external sphincter (sphincterotomy)",
+    "unit": 80,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52281": {
+    "description": "Cystourethroscopy, w/  calibration and/or dilation of urethral stricture or stenosis, w/ or w/o meatotomy and injection procedure for cystography, male or female",
+    "unit": 30,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52283": {
+    "description": "Cystourethroscopy, w/ steroid injection into stricture",
+    "unit": 30,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52285": {
+    "description": "Cystourethroscopy, for treatment of the female urethral syndrome w/ any or all of the following: urethral meatotomy, urethral dilation, internal urethrotomy, lysis of urethrovaginal septal fibrosis, lateral incisions of the bladder neck, and fulguration of polyp(s) of urethra, bladder neck, and/or trigone",
+    "unit": 60,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52290": {
+    "description": "Cystourethroscopy; w/ ureteral meatotomy, unilateral or bilateral",
+    "unit": 70,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52300": {
+    "description": "w/ resection or fulguration of orthotopic ureterocele(s), unilateral or bilateral",
+    "unit": 110,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52301": {
+    "description": "w/ resection or fulguration of ectopic ureterocele(s), unilateral or bilateral",
+    "unit": 110,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52305": {
+    "description": "w/ incision or resection of orifice of bladder diverticulum, single or multiple",
+    "unit": 80,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52310": {
+    "description": "Cystourethroscopy, w/ removal of foreign body, calculus, or ureteral stent from urethra or bladder",
+    "unit": 60,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52317": {
+    "description": "Litholapaxy: crushing or fragmentation of calculus by any means in bladder and removal of fragments; simple or small (less than 2.5 cm)",
+    "unit": 100,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
+  "52318": {
+    "description": "complicated or large (over 2.5 cm)",
+    "unit": 110,
+    "category": "Transurethral Surgery Urethra and Bladder",
+    "subCategory": "nan"
+  },
   "52320": {
     "description": "Cystourethroscopy (including ureteral catheterization); w/ removal of ureteral calculus",
     "unit": 70,
@@ -16865,6 +18743,12 @@
     "category": "Urethra",
     "subCategory": "Incision"
   },
+  "53060": {
+    "description": "Drainage of Skene's gland abscess or cyst",
+    "unit": 15,
+    "category": "Urethra",
+    "subCategory": "Incision"
+  },
   "53080": {
     "description": "Drainage of perineal urinary extravasation",
     "unit": 30,
@@ -16913,6 +18797,12 @@
     "category": "Urethra",
     "subCategory": "Excision"
   },
+  "53250": {
+    "description": "Excision of bulbourethral gland (Cowper's gland)",
+    "unit": 80,
+    "category": "Urethra",
+    "subCategory": "Excision"
+  },
   "53260": {
     "description": "Excision or fulguration; urethral polyp(s), distal urethra",
     "unit": 15,
@@ -16921,6 +18811,12 @@
   },
   "53265": {
     "description": "urethral caruncle",
+    "unit": 15,
+    "category": "Urethra",
+    "subCategory": "Excision"
+  },
+  "53270": {
+    "description": "Skene's glands",
     "unit": 15,
     "category": "Urethra",
     "subCategory": "Excision"
@@ -17507,6 +19403,12 @@
     "category": "Scrotum",
     "subCategory": "Incision"
   },
+  "55101": {
+    "description": "Drainage and debridement of Fournier's gangrene of the scrotum",
+    "unit": 25,
+    "category": "Scrotum",
+    "subCategory": "Incision"
+  },
   "55110": {
     "description": "Scrotal exploration",
     "unit": 25,
@@ -17704,6 +19606,114 @@
     "unit": 400,
     "category": "Prostate",
     "subCategory": "Other Procedures"
+  },
+  "56405": {
+    "description": "Incision and drainage of vulva or perineal abscess",
+    "unit": 15,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Incision"
+  },
+  "56420": {
+    "description": "Incision and drainage of Bartholin's gland abscess",
+    "unit": 25,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Incision"
+  },
+  "56440": {
+    "description": "Marsupialization of Bartholin's gland cyst",
+    "unit": 50,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Incision"
+  },
+  "56441": {
+    "description": "Lysis of labial adhesions",
+    "unit": 25,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Incision"
+  },
+  "56501": {
+    "description": "Destruction of lesion(s), vulva; any method (WART)",
+    "unit": 25,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Destruction"
+  },
+  "56605": {
+    "description": "Biopsy of vulva or perineum ; one lesion",
+    "unit": 25,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56620": {
+    "description": "Vulvectomy simple; partial",
+    "unit": 80,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56625": {
+    "description": "complete",
+    "unit": 150,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56630": {
+    "description": "Vulvectomy, radical, partial;",
+    "unit": 180,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56631": {
+    "description": "w/ unilateral inguinofemoral lymphadenectomy",
+    "unit": 200,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56632": {
+    "description": "w/ bilateral inguinofemoral lymphadenectomy",
+    "unit": 250,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56633": {
+    "description": "Vulvectomy, radical, complete;",
+    "unit": 300,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56634": {
+    "description": "w/ unilateral inguinofemoral lymphadenectomy",
+    "unit": 350,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56637": {
+    "description": "w/ bilateral inguinofemoral lymphadenectomy",
+    "unit": 400,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56640": {
+    "description": "Vulvectomy, radical, complete, w/ inguinofemoral, iliac, and pelvic lymphadenectomy",
+    "unit": 450,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56700": {
+    "description": "Partial hymenectomy or revision of hymenal ring",
+    "unit": 50,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56720": {
+    "description": "Hymenotomy, simple incision",
+    "unit": 25,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
+  },
+  "56740": {
+    "description": "Excision of Bartholin's gland or cyst",
+    "unit": 50,
+    "category": "Vulva, Perineum and Introitus",
+    "subCategory": "Excision"
   },
   "57000": {
     "description": "Colpotomy; w/ exploration",
@@ -18695,11 +20705,1013 @@
     "category": "Parathyroid, Thymus, Adrenal Glands, and Carotid Body",
     "subCategory": "Laparoscopy"
   },
+  "61000": {
+    "description": "Subdural tap through fontanelle, or suture, infant, unilateral or bilateral",
+    "unit": 20,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Injection, Drainage, or Aspiration"
+  },
+  "61020": {
+    "description": "Ventricular puncture through previous burr hole, fontanelle, suture, or implanted ventricular catheter/reservoir",
+    "unit": 20,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Injection, Drainage, or Aspiration"
+  },
+  "61050": {
+    "description": "Cisternal or lateral cervical (C1-C2) puncture",
+    "unit": 60,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Injection, Drainage, or Aspiration"
+  },
+  "61105": {
+    "description": "Twist drill hole for subdural or ventricular puncture; not followed by other surgery",
+    "unit": 100,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61106": {
+    "description": "followed by other surgery",
+    "unit": 105,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61107": {
+    "description": "for implanting venticular catheter or pressure recording device",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61108": {
+    "description": "for evacuation and/or drainage of subdural hematoma",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61120": {
+    "description": "Burr hole(s) for ventricular puncture (including injection of gas, contrast media, dye, or radioactive material); not followed by other surgery",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61130": {
+    "description": "followed by other surgery",
+    "unit": 135,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61140": {
+    "description": "Burr hole(s) or trephine; w/ biopsy of brain or intracranial lesion",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61150": {
+    "description": "w/ drainage of brain abscess or cyst",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61154": {
+    "description": "Burr hole(s) w/ evacuation and/or drainage of hematoma, extradural or subdural",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61156": {
+    "description": "Burr hole(s); w/ aspiration of hematoma or cyst, intracerebral",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61250": {
+    "description": "Burr hole(s) or trephine, supratentorial",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61253": {
+    "description": "Burr hole(s) or trephine, infratentorial, unilateral or bilateral",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Twist Drill, Burr Hole(s), or Trephine"
+  },
+  "61304": {
+    "description": "Craniectomy or craniotomy, exploratory; supratentorial",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61305": {
+    "description": "infratentorial (posterior fossa)",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61312": {
+    "description": "Craniectomy or craniotomy for evacuation of hematoma, supratentorial; extradural or subdural",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61313": {
+    "description": "intracerebral",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61314": {
+    "description": "Craniectomy or craniotomy for evacuation of hematoma, infratentorial; extradural or subdural",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61315": {
+    "description": "intracerebellar",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61320": {
+    "description": "Craniectomy or craniotomy, drainage of intracranial abscess; supratentorial",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61321": {
+    "description": "infratentorial",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61330": {
+    "description": "Decompression of orbit only, transcranial approach",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61332": {
+    "description": "Exploration of orbit (transcranial approach); w/ biopsy",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61333": {
+    "description": "w/ removal of lesion",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61334": {
+    "description": "w/ removal of foreign body",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61340": {
+    "description": "Other cranial decompression (e.g., subtemporal), supratentorial",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61343": {
+    "description": "Craniectomy, suboccipital w/ cervical laminectomy for decompression of medulla and  spinal cord, w/ or w/o dural graft (e.g., Arnold-Chiari malformation)",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61345": {
+    "description": "Other cranial decompression, posterior fossa",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61440": {
+    "description": "Craniotomy for section of tentorium cerebelli",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61450": {
+    "description": "Craniectomy, subtemporal, for section, compression, or decompression of sensory root of gasserian ganglion",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61458": {
+    "description": "Craniectomy, suboccipital; for exploration or decompression of cranial nerves",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61460": {
+    "description": "for section of one or more cranial nerves",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61470": {
+    "description": "for medullary tractotomy",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61480": {
+    "description": "for mesencephalic tractotomy or pedunculotomy",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61490": {
+    "description": "Craniotomy for lobotomy, including cingulotomy",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61500": {
+    "description": "Craniectomy; w/ excision of tumor or other bone lesion of skull",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61501": {
+    "description": "for osteomyelitis",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61510": {
+    "description": "Craniectomy, trephination, bone flap craniotomy; for excision of brain tumor, supratentorial, except meningioma",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61512": {
+    "description": "for excision of meningioma, supratentorial",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61514": {
+    "description": "for excision of brain abscess, supratentorial",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61516": {
+    "description": "for excision or fenestration of cyst, supratentorial",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61518": {
+    "description": "Craniectomy for excision of brain tumor, infratentorial or posterior fossa; except meningioma, cerebellopontine angle tumor, or midline tumor at base of skull",
+    "unit": 525,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61519": {
+    "description": "meningioma",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61520": {
+    "description": "cerebellopontine angle tumor",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61521": {
+    "description": "midline tumor at base of skull",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61522": {
+    "description": "Craniectomy, infratentorial or posterior fossa; for excision of brain abscess",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61524": {
+    "description": "for excision or fenestration of cyst,",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61526": {
+    "description": "Craniectomy, bone flap craniotomy, transtemporal (mastoid) for excision of cerebellopontine angle tumor;",
+    "unit": 650,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61530": {
+    "description": "combined w/ middle/posterior fossa craniotomy/ craniectomy",
+    "unit": 650,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61531": {
+    "description": "Subdural implantation of strip electrodes through one or more burr or trephine hole(s) for long term seizure monitoring",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61533": {
+    "description": "Craniotomy w/ elevation of bone flap; for subdural implantation of an electrode array, for long term seizure monitoring",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61534": {
+    "description": "for excision of epileptogenic focus w/o electrocorticography during surgery",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61535": {
+    "description": "for removal of epidural or subdural electrode array, w/o excision of cerebral tissue",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61536": {
+    "description": "for excision of cerebral epileptogenic focus, w/ electrocorticography during surgery (includes removal of electrode array)",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61538": {
+    "description": "for lobectomy w/ electrocorticography during surgery, temporal lobe",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61539": {
+    "description": "for lobectomy w/ electrocorticography during surgery, other than temporal lobe, partial or total",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61541": {
+    "description": "for transection of corpus callosum",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61542": {
+    "description": "for total hemispherectomy",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61543": {
+    "description": "for partial or subtotal hemispherectomy",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61544": {
+    "description": "for excision of coagulation of choroid plexus",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61545": {
+    "description": "for excision of craniopharyngioma",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61546": {
+    "description": "Craniotomy for hypophysectomy or excision of pituitary tumor, intracranial approach",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61548": {
+    "description": "Hypophysectomy or excision of pituitary tumor, transnasal or transseptal approach, nonstereotactic",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61550": {
+    "description": "Craniectomy for craniosynostosis; single cranial suture",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61552": {
+    "description": "multiple cranial sutures",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61556": {
+    "description": "Craniotomy for craniosynostosis; frontal or parietal bone flap",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61557": {
+    "description": "bifrontal bone flap",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61558": {
+    "description": "Extensive craniectomy for multiple cranial suture craniosynostosis (e.g., cloverleaf skull); not requiring bone grafts",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61559": {
+    "description": "recontouring w/ multiple osteotomies and bone autografts (e.g., barrel-stave procedure) (includes obtaining grafts)",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61563": {
+    "description": "Excision, intra and extracranial, benign tumor of cranial bone (e.g., fibrous dysplasia); w/o optic nerve decompression",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61564": {
+    "description": "w/ optic nerve decompression",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61570": {
+    "description": "Craniectomy or craniotomy; w/ excision of foreign body from brain",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61571": {
+    "description": "w/ treatment of penetrating wound of brain",
+    "unit": 375,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61575": {
+    "description": "Transoral approach to skull base, brain stem or upper spinal cord for biopsy, decompression or excision of lesion;",
+    "unit": 650,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61576": {
+    "description": "requiring splitting of tongue and/or mandible (including tracheostomy)",
+    "unit": 650,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Craniectomy or Craniotomy"
+  },
+  "61580": {
+    "description": "Craniofacial approach to anterior cranial fossa; extradural, including lateral rhinotomy, ethmoidectomy, sphenoidectomy, w/o maxillectomy or orbital exenteration",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61581": {
+    "description": "extradural, including lateral rhinotomy, orbital exenteration, ethmoidectomy, sphenoidectomy and/or maxillectomy",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61582": {
+    "description": "extradural, including unilateral or bifrontal craniotomy, elevation of frontal lobe(s), osteotomy of base of anterior cranial fossa",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61583": {
+    "description": "intradural, including unilateral or bifrontal craniotomy, elevation or resection of frontal lobe, osteotomy of base of anterior cranial fossa",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61584": {
+    "description": "Orbitocranial approach to anterior cranial fossa, extradural, including supraorbital ridge osteotomy and elevation of frontal and/or temporal lobe(s); w/o orbital exenteration",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61585": {
+    "description": "w/ orbital exenteration",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61586": {
+    "description": "Bicoronal, transzygomatic and/or LeFort I osteotomy approach to anterior cranial fossa w/ or w/o internal fixation, w/o bone graft",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Anterior Cranial Fossa"
+  },
+  "61590": {
+    "description": "Infratemporal pre-auricular approach to middle cranial fossa (parapharyngeal space, infratemporal and midline skull base, nasopharynx), w/ or w/o disarticulation of the mandible, including parotidectomy, craniotomy, decompression and/or mobilization of the facial nerve and/or petrous carotid artery",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Middle Cranial Fossa"
+  },
+  "61591": {
+    "description": "Infratemporal post-auricular approach to middle cranial fossa (internal auditory meatus, petrous apex, tentorium, cavernous sinus, parasellar area, infratemporal fossa) inlcuding mastoidectomy, resection of sigmoid sinus, w/ or w/o decompression and/or mobilization of contents of auditory canal or petrous carotid artery",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Middle Cranial Fossa"
+  },
+  "61592": {
+    "description": "Orbitocranial zygomatic approach to middle cranial fossa (cavernous sinus and carotid artery, clivus, basilar artery or petrous apex) including osteotomy of zygoma, craniotomy, extra- or intradural elevation of temporal lobe",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Middle Cranial Fossa"
+  },
+  "61595": {
+    "description": "Transtemporal approach to posterior cranial fossa, jugular foramen or midline skull base, including mastoidectomy, decompression of sigmoid sinus and/or facial nerve, w/ or w/o mobilization",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Posterior Cranial Fossa"
+  },
+  "61596": {
+    "description": "Transcochlear approach to posterior cranial fossa, jugular foramen or midline skull base, including labyrinthectomy, decompression, w/ or w/o mobilization of facial nerve and/or petrous carotid artery",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Posterior Cranial Fossa"
+  },
+  "61597": {
+    "description": "Transcondylar (far lateral) approach to posterior cranial fossa, jugular foramen or midline skull base, including occiptal condylectomy, mastoidectomy, resection of C1-C3 vertebral body(s), decompression of vertebral artery, w/ or w/o mobilization",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Posterior Cranial Fossa"
+  },
+  "61598": {
+    "description": "Transpetrosal approach to posterior cranial fossa, clivus or framen magnum, including ligation of superior petrosal sinus and/or sigmoid sinus",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Posterior Cranial Fossa"
+  },
+  "61600": {
+    "description": "Resection or excision of neoplastic, vascular or infectious lesion of base of anterior cranial fossa; extradural",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Anterior Cranial Fossa"
+  },
   "61601": {
     "description": "intradural, including dural repair, w/ or w/o graft",
     "unit": 550,
-    "category": "nan",
-    "subCategory": "nan"
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Anterior Cranial Fossa"
+  },
+  "61605": {
+    "description": "Resection or excision of neoplastic, vascular or infectious lesion of infratemporal fossa, parapharyngeal space, petrous apex; extradural",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61606": {
+    "description": "intradural, including dural repair, w/ or w/o graft",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61607": {
+    "description": "Resection or excision of neoplastic, vascular or infectious lesion of parasellar area, cavernous sinus, clivus or midline skull base; extradural",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61608": {
+    "description": "intradural, including dural repair, w/ or w/o graft",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61609": {
+    "description": "Transection or ligation, carotid artery in cavernous sinus; w/o repair",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61610": {
+    "description": "w/ repair by anastomosis or graft",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61611": {
+    "description": "Transection or ligation , carotid artery in petrous canal; w/o repair",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61612": {
+    "description": "w/ repair by anastomosis or graft",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61613": {
+    "description": "Obliteration of carotid aneurysm, arteriovenous malformation, or carotid-cavernous fistula by dissection w/in cavernous sinus",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Middle Cranial Fossa"
+  },
+  "61615": {
+    "description": "Resection or excision of neoplastic, vascular or infectious lesion of base of posterior cranial fossa, jugular foramen, foramen magnum, or CI-C3 vertebral bodies; extradural",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Posterior Cranial Fossa"
+  },
+  "61616": {
+    "description": "intradural, including dural repair, w/ or w/o graft",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Base of Posterior Cranial Fossa"
+  },
+  "61618": {
+    "description": "Secondary repair of dura for CSF leak, anterior, middle or posterior cranial fossa following surgery of the skull base; by free tissue graft (e.g., pericranium, fascia, tensor fascia lata, adipose tissue, homologous or synthetic grafts)",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair and / or Reconstruction of Surgical Defects of Skull Base"
+  },
+  "61619": {
+    "description": "by local or regionalized vascularized pedicle flap or myocutaneous flap (including galea,temporalis, frontalis or occipitalis muscle)",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair and / or Reconstruction of Surgical Defects of Skull Base"
+  },
+  "61624": {
+    "description": "Transcatheter oclussion or embolization (e.g., for tumor destruction, to achieve hemostasis, to occlude a vascular malformation), percutaneous, any method; central nervous system (intracranial, spinal cord)",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Endovascular Therapy"
+  },
+  "61626": {
+    "description": "non-central nervous system, head or neck (extracranial, brachiocephalic branch)",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Endovascular Therapy"
+  },
+  "61680": {
+    "description": "Surgery of intracranial arteriovenous malformation; supratentorial, simple",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61682": {
+    "description": "supratentorial, complex",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61684": {
+    "description": "infratentorial, simple",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61686": {
+    "description": "infratentorial, complex",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61690": {
+    "description": "dural, simple",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61692": {
+    "description": "dural, complex",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61700": {
+    "description": "Surgery of intracranial aneurysm, intracranial approach; carotid circulation",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61702": {
+    "description": "vertebral-basilar circulation",
+    "unit": 650,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61703": {
+    "description": "Surgery of intracranial aneurysm, cervical approach by application of occluding clamp to cervical carotid artery (Selverstone-Crutchfield type)",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61705": {
+    "description": "Surgery of aneurysm, vascular malformation or carotid-cavernous fistula; by intracranial and cervical occlusion of carotid artery",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61708": {
+    "description": "by intracranial electrothrombosis",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61710": {
+    "description": "by intra-arterial embolization, injection procedure or balloon catheter",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61711": {
+    "description": "Anastomosis, arterial, extracranial-intracranial (e.g., middle cerebral/cortical) arteries",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61712": {
+    "description": "Microdissection, intracranial or spinal procedure (list separately in addition to code for primary procedure)",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Surgery for Aneurym, Arteriovenous Malformation or Vascular Disease"
+  },
+  "61720": {
+    "description": "Creation of lesion by stereotactic method, including burr hole(s) and localizing and recording techniques, single or multiple stages; globus pallidus or thalamus",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61735": {
+    "description": "subcortical structure(s) other than globus pallidus or thalamus",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61750": {
+    "description": "Stereotactic biopsy, aspiration, or excision,including burr hole(s), for intracranial lesion;",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61751": {
+    "description": "w/ computerized axial tomography",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61760": {
+    "description": "Stereotactic implantation of depth electrodes into the cerebrum for long term seizure monitoring",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61770": {
+    "description": "Stereotactic localization , any method, including burr hole(s), w/ insertion of catheter(s) for brachytherapy",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61790": {
+    "description": "Creation of lesion by stereotactic method, percutaneous, by neurolytic agent (e.g., alcohol, thermal, electrical, radiofrequency); gasserian ganglion (RHIZOTOMY)",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61791": {
+    "description": "trigeminal medullary tract",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61793": {
+    "description": "Stereotactic radiosurgery (particle beam,gamma ray or linear accelerator)",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61795": {
+    "description": "Stereotactic computer assisted volumetric intracranial procedure",
+    "unit": 500,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Stereotaxis"
+  },
+  "61850": {
+    "description": "Twist drill or burr hole(s) for implantation of neurostimulator electrodes; cortical",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61855": {
+    "description": "subcortical",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61860": {
+    "description": "Craniectomy or craniotomy for implantation of neurostimulator electrodes, cerebral; cortical",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61865": {
+    "description": "subcortical",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61870": {
+    "description": "Craniectomy for implantation of neurostimulator electrodes, cerebellar; cortical",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61875": {
+    "description": "subcortical",
+    "unit": 550,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "61885": {
+    "description": "Incision and subcutaneous placement of cranial neurostimulator pulse generator or receiver, direct or inductive coupling",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neurostimulators (Intracranial)"
+  },
+  "62000": {
+    "description": "Elevation of depressed skull fracture; simple, extradural",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62005": {
+    "description": "compound or comminuted, extradural",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62010": {
+    "description": "w/ repair of dura and /or debridement of brain",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62100": {
+    "description": "Craniotomy for repair of dural /CSF leak, including surgery for rhinorrhea/otorrhea",
+    "unit": 600,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62115": {
+    "description": "Reduction of craniomegalic skull (e.g., treated hydrocephalus); not requiring bone grafts or cranioplasty",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62116": {
+    "description": "w/ simple cranioplasty",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62117": {
+    "description": "requiring craniotomy and reconstruction w/ or w/o bone graft (includes obtaining grafts)",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62120": {
+    "description": "Repair of encephalocele, skull vault, including cranioplasty",
+    "unit": 450,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62121": {
+    "description": "Craniotomy for repair of encephalocele , skull base",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62140": {
+    "description": "Cranioplasty for skull defect; up to 5 cm diameter",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62141": {
+    "description": "larger than 5 cm diameter",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62142": {
+    "description": "Removal of bone flap or prosthetic plate of skull",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62143": {
+    "description": "Replacement of bone flap or prosthetic plate of skull",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62145": {
+    "description": "Cranioplasty for skull defect w/ reparative brain surgery",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62146": {
+    "description": "Cranioplasty w/ autograft (includes obtaining bone grafts); up to 5 cm diameter",
+    "unit": 350,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62147": {
+    "description": "larger than 5 cm diameter",
+    "unit": 400,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Repair"
+  },
+  "62160": {
+    "description": "Neuroendoscopy, intracranial, for placement or replacement of ventricular catheter and attachment to shunt system or external drainage",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neuroendoscopy"
+  },
+  "62161": {
+    "description": "Neuroendoscopy, intracranial; with dissection of adhesions, fenestration of septum pellucidum or intraventricular cyst (including placement, replacement or removal of ventricular catheter)",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neuroendoscopy"
+  },
+  "62162": {
+    "description": "with fenestration or excision of colloid cyst, including placement of external ventricular catheter for drainage",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neuroendoscopy"
+  },
+  "62163": {
+    "description": "with retrieval of foreign body",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neuroendoscopy"
+  },
+  "62165": {
+    "description": "with excision of pituitary tumor, transnasal or transphenoidal approach",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "Neuroendoscopy"
+  },
+  "62180": {
+    "description": "Ventriculocisternostomy (Torkildsen type operation)",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62190": {
+    "description": "Creation of shunt; subarachnoid/subdural-atrial,  -jugular,   -auricular",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62192": {
+    "description": "subarachnoid/subdural-peritonial, -pleural, other terminus",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62200": {
+    "description": "Ventriculocisternostomy, third ventricle;",
+    "unit": 250,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62201": {
+    "description": "stereotactic method",
+    "unit": 300,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62220": {
+    "description": "Creation of shunt; ventriculo-atrial, -jugular,-auricular",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62223": {
+    "description": "ventriculo-peritonial,-pleural, other terminus",
+    "unit": 200,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
+  },
+  "62230": {
+    "description": "Replacement or revision of CSF (VP) shunt, obstructed valve, or distal catheter in shunt system",
+    "unit": 150,
+    "category": "Skull, Meninges, and Brain",
+    "subCategory": "CSF Shunt"
   },
   "62268": {
     "description": "Percutaneous aspiration, spinal cord cyst or syrinx",
@@ -19451,6 +22463,60 @@
     "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
     "subCategory": "Transection or Avulsion"
   },
+  "64774": {
+    "description": "Excision of neuroma; cutaneous nerve, surgically identifiable",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64776": {
+    "description": "digital nerve, one or both, same digit",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64782": {
+    "description": "hand or foot, except digital nerve",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64784": {
+    "description": "major peripheral nerve, except sciatic",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64786": {
+    "description": "sciatic nerve",
+    "unit": 50,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64788": {
+    "description": "Excision of neurofibroma or neurolemmoma; cutaneous nerve",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64790": {
+    "description": "major peripheral nerve",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64792": {
+    "description": "extensive (including malignant type)",
+    "unit": 50,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
+  "64795": {
+    "description": "Biopsy of nerve",
+    "unit": 30,
+    "category": "Extracranial Nerves, Peripheral Nerves, and Autonomic Nervous System",
+    "subCategory": "Somatic Nerves"
+  },
   "64802": {
     "description": "Sympathectomy, cervical",
     "unit": 100,
@@ -19835,6 +22901,12 @@
     "category": "Eye and Ocular Adnexa-Eyeball",
     "subCategory": "Repair of Laceration"
   },
+  "65290": {
+    "description": "Repair of wound, extraocular muscle, tendon and/ or Tenon's capsule",
+    "unit": 50,
+    "category": "Eye and Ocular Adnexa-Eyeball",
+    "subCategory": "Repair of Laceration"
+  },
   "65400": {
     "description": "Excision of lesion, cornea (keratectomy, lamellar, partial), except pterygium",
     "unit": 40,
@@ -20028,7 +23100,7 @@
     "subCategory": "Other Procedures"
   },
   "65930": {
-    "description": "Other Procedures",
+    "description": "Removal of blood clot, anterior segment eye",
     "unit": 30,
     "category": "Anterior Chamber",
     "subCategory": "Other Procedures"
@@ -20591,6 +23663,144 @@
     "category": "Sclera",
     "subCategory": "Repair"
   },
+  "67311": {
+    "description": "Strabismus surgery, recession or resection procedure (patient not previously operated on); one horizontal muscle",
+    "unit": 55,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67312": {
+    "description": "two horizontal muscles",
+    "unit": 80,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67314": {
+    "description": "one vertical muscle (excluding superior oblique)",
+    "unit": 80,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67316": {
+    "description": "two or more vertical muscles (excluding superior oblique)",
+    "unit": 100,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67318": {
+    "description": "Strabismus surgery, any procedure (patient not previously operated on), superior oblique muscle",
+    "unit": 100,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67320": {
+    "description": "Transposition procedure (e.g., for paretic extraocular muscle), any extraocular muscle  (specify)",
+    "unit": 100,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67331": {
+    "description": "Strabismus surgery on patient w/ previous eye surgery or injury that did not involve the extraocular muscles",
+    "unit": 100,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67332": {
+    "description": "Strabismus surgery on patient w/ scaring of extraocular muscles (e.g., prior ocular injury, strabismus or retinal detachment surgery) or restrictive myopathy (e.g., dysthyroid ophthalmopathy)",
+    "unit": 110,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67334": {
+    "description": "Strabismus surgery by posterior fixation suture technique, w/ or w/o muscle recession",
+    "unit": 70,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67340": {
+    "description": "Strabismus surgery involving exploration and/or repair of detached extraocular muscle(s)",
+    "unit": 140,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67343": {
+    "description": "Release of extensive scar tissue w/o detaching extraocular muscle",
+    "unit": 100,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67345": {
+    "description": "Chemodenervation of extraocular muscle",
+    "unit": 50,
+    "category": "Extraocular Muscles",
+    "subCategory": "nan"
+  },
+  "67350": {
+    "description": "Biopsy of extraocular muscle",
+    "unit": 50,
+    "category": "Extraocular Muscles",
+    "subCategory": "Other Procedures"
+  },
+  "67400": {
+    "description": "Orbitotomy w/o bone flap (frontal or transconjunctival approach); for exploration, w/ or w/o biopsy",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67405": {
+    "description": "w/ drainage only",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67412": {
+    "description": "w/ removal of lesion",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67413": {
+    "description": "w/ removal of foreign body",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67414": {
+    "description": "w/ removal of bone for decompression",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67415": {
+    "description": "Fine needle aspiration of orbital contents",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67420": {
+    "description": "Orbitotomy w/ bone flap or window, lateral approach (e.g., Kroenlein); w/ removal of lesion",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67430": {
+    "description": "w/ removal of foreign body",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67440": {
+    "description": "w/ drainage",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
+  "67445": {
+    "description": "w/ removal of bone for decompression",
+    "unit": 300,
+    "category": "Orbit",
+    "subCategory": "Decompression"
+  },
   "67550": {
     "description": "Orbital implant (implant outside muscle cone); insertion ",
     "unit": 65,
@@ -20759,6 +23969,12 @@
     "category": "Eyelids",
     "subCategory": "Repair (Brow Ptosis, Blepharoptosis, Lid Retraction, Ectropion, Entropion)"
   },
+  "67908": {
+    "description": "conjunctivo-tarso-Muller's muscle-levator resection (Fasanella-Servat type)",
+    "unit": 100,
+    "category": "Eyelids",
+    "subCategory": "Repair (Brow Ptosis, Blepharoptosis, Lid Retraction, Ectropion, Entropion)"
+  },
   "67911": {
     "description": "Repair of lid retraction (eyelid recession); without spacer ",
     "unit": 125,
@@ -20772,7 +23988,7 @@
     "subCategory": "Repair (Brow Ptosis, Blepharoptosis, Lid Retraction, Ectropion, Entropion)"
   },
   "67914": {
-    "description": "Repair of \"ectropion\": suture",
+    "description": "Repair of ectropion: suture",
     "unit": 30,
     "category": "Eyelids",
     "subCategory": "Repair (Brow Ptosis, Blepharoptosis, Lid Retraction, Ectropion, Entropion)"
@@ -22050,8 +25266,8 @@
     "subCategory": "Radiology"
   },
   "75992": {
-    "description": "nan",
-    "unit": 0,
+    "description": "Transluminal atherectomy, peripheral artery, radiological supervision and interpretation",
+    "unit": 150,
     "category": "Transluminal Atherectomy",
     "subCategory": "Radiology"
   },
@@ -22068,8 +25284,8 @@
     "subCategory": "Radiology"
   },
   "76003": {
-    "description": "nan",
-    "unit": 0,
+    "description": "Fluoroscopic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device)",
+    "unit": 30,
     "category": "Other Procedures",
     "subCategory": "Radiology"
   },
@@ -22360,6 +25576,78 @@
     "unit": 40,
     "category": "Gastroenterology",
     "subCategory": "nan"
+  },
+  "92973": {
+    "description": "Percutaneous transluminal coronary thrombectomy",
+    "unit": 200,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92975": {
+    "description": "Thrombolysis, coronary; by intracoronary infusion, including coronary angiography",
+    "unit": 150,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92980": {
+    "description": "Transcatheter placement of an intracoronary stent(s), percutaneous, with or without other therapeutic interventions, any method; single vessel (PCI)",
+    "unit": 200,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92981": {
+    "description": "each additional vessel",
+    "unit": 200,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92982": {
+    "description": "Percutaneous transluminal coronary balloon angioplasty, one or more vessel (PTCA)",
+    "unit": 200,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92986": {
+    "description": "Percutaneous balloon valvuloplasty; aortic",
+    "unit": 350,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92987": {
+    "description": "mitral",
+    "unit": 350,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92990": {
+    "description": "pulmonary valve",
+    "unit": 350,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92992": {
+    "description": "Atrial septectomy or septostomy; transvenous method, balloon (e.g., Rashkind type) (includes cardiac catheterization)",
+    "unit": 125,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92993": {
+    "description": "blade method (Park septostomy) (includes cardiac catheterization)",
+    "unit": 125,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92995": {
+    "description": "Percutaneous transluminal coronary atherectomy, by mechanical or other method, with or without balloon angioplasty, one or more vessel",
+    "unit": 200,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
+  },
+  "92997": {
+    "description": "Percutaneous transluminal pulmonary balloon angioplasty, one or more vessel",
+    "unit": 75,
+    "category": "Radiology",
+    "subCategory": "Therapeutic Services"
   },
   "93501": {
     "description": "Right heart catheterization ",
@@ -22674,7 +25962,7 @@
     "subCategory": "nan"
   },
   "99256": {
-    "description": "Preoperative inpatient consultation for a new or established patient which \"requires\": an expanded problem focused history, examination and medical decision making.  This service is requested by another physician or an appropriate source; the consultant advises the requesting physician about the management of a specific problem  including follow-up care for 90 days after procedure. (CP Clearance) ",
+    "description": "Preoperative inpatient consultation for a new or established patient which requires: an expanded problem focused history, examination and medical decision making.  This service is requested by another physician or an appropriate source; the consultant advises the requesting physician about the management of a specific problem  including follow-up care for 90 days after procedure. (CP Clearance)",
     "unit": 40,
     "category": "Preoperative Inpatient Consultation and Operative Standby",
     "subCategory": "nan"
@@ -22692,16 +25980,9 @@
     "subCategory": "nan"
   },
   "99501": {
-    "description": "Avian Influenza (Bird Flu) Package",
+    "description": "Severe Acute Respiratory Syndrome (SARS) Package / Avian Influenza (Bird Flu) Package",
     "unit": 0,
     "category": "Severe Acute Respiratory Syndrome (SARS)/Avian Influenza (Bird Flu)",
-    "subCategory": "nan"
-
-    },
-  "52310": {
-    "description": "Cystourethroscopy, w/ removal of foreign body, calculus, or ureteral stent from urethra or bladder",
-    "unit": 60,
-    "category": "Transurethral Surgery Urethra and Bladder",
     "subCategory": "nan"
   }
 }
