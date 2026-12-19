@@ -4,997 +4,641 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CSTools Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>
   (function(){
-    var saved = localStorage.getItem('cstools-theme');
-    var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-    document.documentElement.setAttribute('data-theme', theme);
+    var s=null; try{ s=localStorage.getItem('cstools-theme'); }catch(e){}
+    var t=s||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    document.documentElement.setAttribute('data-theme',t);
   })();
 </script>
 <style>
   :root{
-    --bg:            #0a0f1c;
-    --panel:         #101a2c;
-    --panel-alt:     #16233a;
-    --line:          #223252;
-    --text:          #e8edf6;
-    --muted:         #8b98ac;
-    --teal:          #2dd4bf;
-    --teal-dim:      #1a3a37;
-    --amber:         #f5a623;
-    --amber-dim:     #3a2c14;
-    --danger:        #ef4444;
-    --surface:       #0d1626;
-    --radius:        14px;
-    --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
-    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color-scheme: dark;
+    --bg:#f3f5f8; --panel:#ffffff; --sunk:#f3f5f8; --line:#e0e6ee; --line-strong:#c9d2de;
+    --text:#0f1b2d; --muted:#5b6a7e;
+    --cov:#0b7f74; --cov-soft:#dcf3ef;
+    --pat:#c2680a; --pat-soft:#fbead3;
+    --ink:#0f1b2d; --on-ink:#ffffff;
+    --danger:#d12f2f;
+    --shadow:0 1px 2px rgba(15,27,45,.05), 0 12px 32px -16px rgba(15,27,45,.18);
+    --sans:'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color-scheme:light;
   }
-
-  html[data-theme="light"]{
-    --bg:            #f5f7fb;
-    --panel:         #ffffff;
-    --panel-alt:     #eef2f9;
-    --line:          #dbe3ef;
-    --text:          #10182b;
-    --muted:         #5b6b84;
-    --teal:          #0f9c8f;
-    --teal-dim:      #d9f5f1;
-    --amber:         #b5790f;
-    --amber-dim:     #fbe8cc;
-    --danger:        #dc2626;
-    --surface:       #eef2f9;
-    color-scheme: light;
+  html[data-theme="dark"]{
+    --bg:#09111d; --panel:#0f1a2b; --sunk:#0b1523; --line:#1d2c44; --line-strong:#2d4163;
+    --text:#e9eef6; --muted:#93a1b6;
+    --cov:#35d0bd; --cov-soft:#12352f;
+    --pat:#f2a23f; --pat-soft:#3a2a12;
+    --ink:#e9eef6; --on-ink:#09111d;
+    --danger:#f26a6a;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 16px 40px -20px rgba(0,0,0,.7);
+    color-scheme:dark;
   }
-
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
-
   *{ box-sizing:border-box; }
-
+  html{ -webkit-text-size-adjust:100%; }
   body{
-    margin:0;
-    min-height:100vh;
-    background:
-      radial-gradient(1100px 600px at 15% -10%, #12213f 0%, transparent 60%),
-      radial-gradient(900px 500px at 110% 10%, #142a2a 0%, transparent 55%),
-      var(--bg);
-    color:var(--text);
-    font-family:var(--sans);
-    padding:1.5rem 1rem 3rem;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    transition:background-color .3s ease, color .3s ease;
+    margin:0; min-height:100vh; background:var(--bg); color:var(--text);
+    font-family:var(--sans); font-size:15px; line-height:1.5;
+    padding:1.25rem 1rem 3rem;
+    transition:background-color .25s ease, color .25s ease;
   }
+  .shell{ width:100%; max-width:1000px; margin:0 auto; }
+  button{ font-family:inherit; }
+  :focus-visible{ outline:2px solid var(--cov); outline-offset:2px; }
 
-  html[data-theme="light"] body{
-    background:
-      radial-gradient(1100px 600px at 15% -10%, #e2ecff 0%, transparent 60%),
-      radial-gradient(900px 500px at 110% 10%, #dcf5ef 0%, transparent 55%),
-      var(--bg);
+  /* ---------- top bar ---------- */
+  .topbar{ display:flex; align-items:center; gap:1rem; flex-wrap:wrap; margin-bottom:1.5rem; }
+  .brand{ display:flex; align-items:center; gap:.7rem; margin-right:auto; }
+  .brand-mark, .brand img{
+    width:40px; height:40px; border-radius:12px; flex:none; object-fit:cover;
   }
-
-  /* ---------- header ---------- */
-  .topbar{
-    width:100%; max-width:900px;
-    display:flex; align-items:center; justify-content:space-between;
-    margin-bottom:1.25rem;
-    gap:1rem;
-  }
-  .brand{
-    display:flex;
-    align-items:center;
-    gap:.65rem;
-  }
-  .theme-toggle{
-    flex:0 0 auto;
-    width:42px; height:42px;
-    border-radius:12px;
-    background:var(--panel-alt);
-    border:1px solid var(--line);
-    color:var(--text);
+  .brand-mark{
     display:flex; align-items:center; justify-content:center;
-    cursor:pointer;
-    transition:border-color .15s ease, transform .15s ease, background .15s ease;
+    background:var(--ink); color:var(--on-ink); font-weight:800; font-size:.9rem; letter-spacing:.02em;
   }
-  .theme-toggle:hover{ border-color:var(--teal); transform:translateY(-1px); }
-  .theme-toggle:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; }
+  .brand-text strong{ display:block; font-size:1.05rem; font-weight:800; line-height:1.15; }
+  .brand-text span{ color:var(--muted); font-size:.8rem; }
+
+  nav{ display:flex; gap:.25rem; padding:.25rem; background:var(--panel); border:1px solid var(--line); border-radius:999px; }
+  nav a{
+    color:var(--muted); text-decoration:none; font-weight:600; font-size:.85rem;
+    padding:.45rem .95rem; border-radius:999px; transition:color .15s, background .15s;
+  }
+  nav a:hover{ color:var(--text); background:var(--sunk); }
+  nav a[aria-current="page"]{ background:var(--ink); color:var(--on-ink); }
+
+  .theme-toggle{
+    width:42px; height:42px; border-radius:50%; border:1px solid var(--line); background:var(--panel);
+    color:var(--text); display:grid; place-items:center; cursor:pointer; transition:border-color .15s, background .15s;
+  }
+  .theme-toggle:hover{ border-color:var(--line-strong); }
   .theme-toggle svg{ width:18px; height:18px; }
   .theme-toggle .icon-sun{ display:none; }
-  .theme-toggle .icon-moon{ display:block; }
-  html[data-theme="light"] .theme-toggle .icon-sun{ display:block; }
-  html[data-theme="light"] .theme-toggle .icon-moon{ display:none; }
-  .brand-mark{
-    width:38px; height:38px;
-    border-radius:10px;
-    background:linear-gradient(145deg, var(--teal), #1b8f82);
-    display:flex; align-items:center; justify-content:center;
-    font-family:var(--mono); font-weight:700; color:#03211d;
-    font-size:.95rem;
-    box-shadow:0 0 0 1px rgba(45,212,191,.25), 0 8px 24px -8px rgba(45,212,191,.5);
-  }
-  .brand img.glow-logo{
-    width:38px; height:38px; border-radius:10px; object-fit:cover;
-  }
-  .brand-text{ line-height:1.1; }
-  .brand-text strong{ display:block; font-size:1.05rem; letter-spacing:.01em; }
-  .brand-text span{ color:var(--muted); font-size:.78rem; }
+  html[data-theme="dark"] .theme-toggle .icon-sun{ display:block; }
+  html[data-theme="dark"] .theme-toggle .icon-moon{ display:none; }
 
-  .nav-container{
-    display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem;
-    margin-bottom:1.5rem;
+  /* ---------- scheme picker ---------- */
+  h1{ margin:0 0 .25rem; font-size:clamp(1.5rem,4vw,2rem); font-weight:800; letter-spacing:-.02em; }
+  .lede{ margin:0 0 1.25rem; color:var(--muted); max-width:56ch; }
+  .chips{ display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.25rem; }
+  .chip{
+    display:inline-flex; align-items:center; gap:.5rem; cursor:pointer;
+    padding:.5rem .9rem .5rem .55rem; border-radius:999px;
+    background:var(--panel); border:1px solid var(--line); color:var(--text);
+    font-size:.85rem; font-weight:600; transition:border-color .15s, background .15s, color .15s;
   }
-  .nav-button{
-    display:inline-flex; align-items:center; gap:.4rem;
-    background:var(--panel-alt);
-    border:1px solid var(--line);
-    color:var(--text);
-    padding:.6rem 1.05rem;
-    border-radius:999px;
-    text-decoration:none;
-    font-weight:500;
-    font-size:.85rem;
-    transition:border-color .18s ease, transform .18s ease, background .18s ease;
+  .chip b{
+    display:grid; place-items:center; width:22px; height:22px; border-radius:50%;
+    background:var(--sunk); color:var(--muted); font-size:.75rem; font-weight:700;
   }
-  .nav-button:hover{ border-color:var(--teal); background:#132437; transform:translateY(-1px); }
-  .nav-button:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; }
+  .chip:hover{ border-color:var(--line-strong); }
+  .chip[aria-selected="true"]{ background:var(--ink); border-color:var(--ink); color:var(--on-ink); }
+  .chip[aria-selected="true"] b{ background:var(--on-ink); color:var(--ink); }
 
-  /* ---------- layout shell ---------- */
-  .app{
-    width:100%;
-    max-width:900px;
-    background:var(--panel);
-    border:1px solid var(--line);
-    border-radius:20px;
-    box-shadow:0 30px 60px -30px rgba(0,0,0,.6);
-    overflow:hidden;
-  }
-  .app-head{
-    padding:1.5rem 1.5rem .25rem;
-    text-align:center;
-  }
-  .app-head h1{
-    margin:0 0 .25rem;
-    font-size:1.35rem;
-    letter-spacing:.01em;
-  }
-  .app-head p{
-    margin:0; color:var(--muted); font-size:.85rem;
-  }
-
-  /* ---------- scheme selector ---------- */
-  .scheme-select-wrap{
-    padding:1.25rem 1.5rem .75rem;
-  }
-  select#schemeSelect{
-    width:100%;
-    appearance:none;
-    -webkit-appearance:none;
-    background:var(--panel-alt)
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b98ac' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'></polyline></svg>")
-      no-repeat right .9rem center / 18px 18px;
-    border:1px solid var(--line);
-    color:var(--text);
-    font-family:var(--sans);
-    font-size:.88rem;
-    font-weight:600;
-    padding:.85rem 2.6rem .85rem 1rem;
-    border-radius:12px;
-    cursor:pointer;
-    transition:border-color .16s ease, background .16s ease;
-  }
-  select#schemeSelect:hover{ border-color:#3a4d70; }
-  select#schemeSelect:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; }
-  select#schemeSelect option{
-    background:var(--panel);
-    color:var(--text);
-  }
-
-  /* ---------- scheme panel ---------- */
-  .scheme{
-    display:none;
-    padding:.5rem 1.5rem 1.75rem;
-    animation:fadeIn .22s ease;
-  }
-  .scheme.active{ display:block; }
-  @keyframes fadeIn{ from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);} }
-
-  .scheme-desc{
-    color:var(--muted);
-    font-size:.82rem;
-    margin:0 0 1.1rem;
-    padding-bottom:1.1rem;
-    border-bottom:1px dashed var(--line);
-  }
+  /* ---------- workspace ---------- */
+  .workspace{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; align-items:start; }
+  .card{ background:var(--panel); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); }
+  .inputs{ padding:1.4rem; }
+  .scheme[hidden]{ display:none; }
+  .scheme-title{ margin:0 0 .3rem; font-size:1.05rem; font-weight:700; }
+  .scheme-desc{ margin:0 0 1.25rem; color:var(--muted); font-size:.85rem; }
 
   .field{ margin-bottom:1rem; }
-  .field label{
-    display:block; margin-bottom:.4rem;
-    font-size:.8rem; font-weight:500; color:var(--muted);
-  }
+  .field label{ display:block; margin-bottom:.4rem; font-size:.82rem; font-weight:600; }
   .input-wrap{ position:relative; }
-  .input-wrap .prefix{
-    position:absolute; left:.9rem; top:50%; transform:translateY(-50%);
-    color:var(--muted); font-family:var(--mono); font-size:.9rem; pointer-events:none;
+  .input-wrap .cur{
+    position:absolute; left:.95rem; top:50%; transform:translateY(-50%);
+    color:var(--muted); font-weight:600; pointer-events:none;
   }
-  input[type="number"], input[type="text"]{
-    width:100%;
-    padding:.8rem .9rem;
-    font-size:.95rem;
-    font-family:var(--mono);
-    border:1px solid var(--line);
-    border-radius:10px;
-    background:var(--surface);
-    color:var(--text);
-    transition:border-color .15s ease, box-shadow .15s ease, background-color .2s ease;
+  input[type="number"]{
+    width:100%; padding:.8rem .95rem .8rem 2.1rem; font:inherit; font-size:1.05rem; font-weight:600;
+    font-variant-numeric:tabular-nums; color:var(--text);
+    background:var(--sunk); border:1px solid var(--line); border-radius:10px;
+    transition:border-color .15s, box-shadow .15s, background-color .2s;
   }
-  input::placeholder{ color:var(--muted); font-family:var(--sans); }
-  input:focus{
-    outline:none;
-    border-color:var(--teal);
-    box-shadow:0 0 0 3px rgba(45,212,191,.15);
-  }
-  input.invalid{ border-color:var(--danger); box-shadow:0 0 0 3px rgba(239,68,68,.15); }
+  input[type="number"]::placeholder{ color:var(--muted); opacity:.6; font-weight:500; }
+  input[type="number"]:focus{ outline:none; border-color:var(--cov); box-shadow:0 0 0 3px color-mix(in srgb, var(--cov) 22%, transparent); background:var(--panel); }
 
-  .field-error{
-    color:var(--danger); font-size:.75rem; margin-top:.35rem; display:none;
+  .toggle{
+    display:flex; align-items:center; gap:.7rem; margin:1.25rem 0 0; padding:.75rem .9rem;
+    background:var(--sunk); border:1px solid var(--line); border-radius:12px; cursor:pointer; user-select:none;
   }
+  .toggle input{ position:absolute; opacity:0; pointer-events:none; }
+  .toggle .sw{ flex:none; width:36px; height:21px; border-radius:999px; background:var(--line-strong); position:relative; transition:background .2s; }
+  .toggle .sw::after{
+    content:''; position:absolute; top:3px; left:3px; width:15px; height:15px; border-radius:50%;
+    background:#fff; transition:transform .2s;
+  }
+  .toggle input:checked + .sw{ background:var(--cov); }
+  .toggle input:checked + .sw::after{ transform:translateX(15px); }
+  .toggle input:focus-visible + .sw{ outline:2px solid var(--cov); outline-offset:2px; }
+  .toggle span.t{ font-size:.85rem; font-weight:600; }
 
-  .checkbox-row{
-    display:flex; align-items:center; gap:.55rem;
-    margin:1rem 0 1.2rem;
-    padding:.65rem .8rem;
-    background:var(--surface);
-    border:1px solid var(--line);
-    border-radius:10px;
-    transition:background-color .2s ease;
+  .reset{
+    margin-top:1.25rem; background:none; border:none; padding:.25rem 0; cursor:pointer;
+    color:var(--muted); font-size:.85rem; font-weight:600; text-decoration:underline; text-underline-offset:3px;
   }
-  .checkbox-row input{ width:17px; height:17px; accent-color:var(--teal); cursor:pointer; }
-  .checkbox-row label{ font-size:.83rem; color:var(--text); cursor:pointer; user-select:none; }
-
-  .btn-row{ display:flex; gap:.6rem; margin-top:.25rem; flex-wrap:wrap; }
-  button.primary, button.ghost{
-    flex:1 1 140px;
-    padding:.75rem 1rem;
-    font-size:.85rem;
-    font-weight:600;
-    border-radius:10px;
-    cursor:pointer;
-    border:1px solid transparent;
-    transition:transform .15s ease, background .15s ease, border-color .15s ease;
-  }
-  button.primary{
-    background:linear-gradient(145deg, var(--teal), #17847a);
-    color:#03211d;
-  }
-  button.primary:hover{ transform:translateY(-1px); }
-  button.ghost{
-    background:transparent;
-    border-color:var(--line);
-    color:var(--muted);
-  }
-  button.ghost:hover{ border-color:#3a4d70; color:var(--text); }
-  button:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; }
+  .reset:hover{ color:var(--text); }
 
   /* ---------- result ---------- */
-  .result-card{
-    margin-top:1.25rem;
-    background:var(--surface);
-    border:1px solid var(--line);
-    border-radius:14px;
-    padding:1.1rem 1.1rem 1.3rem;
-    display:none;
-    transition:background-color .2s ease;
+  .result{ padding:1.4rem; position:sticky; top:1rem; }
+  .result-empty{ color:var(--muted); font-size:.9rem; padding:2.5rem 0; text-align:center; }
+  .hero-label{ color:var(--muted); font-size:.85rem; font-weight:600; }
+  .hero-value{
+    margin:.1rem 0 1rem; font-size:clamp(2.1rem,7vw,3rem); font-weight:800; letter-spacing:-.03em;
+    font-variant-numeric:tabular-nums; line-height:1.1; color:var(--pat);
   }
-  .result-card.show{ display:block; animation:fadeIn .25s ease; }
+  .hero-value small{ font-size:.5em; font-weight:700; margin-right:.2em; color:var(--muted); }
+  .split{ display:flex; height:12px; border-radius:999px; overflow:hidden; background:var(--line); gap:2px; }
+  .split i{ display:block; min-width:0; transition:width .4s ease; }
+  .split .c{ background:var(--cov); }
+  .split .p{ background:var(--pat); }
+  .legend{ display:flex; gap:1.1rem; margin:.6rem 0 1.1rem; font-size:.78rem; color:var(--muted); font-weight:500; }
+  .legend span{ display:inline-flex; align-items:center; gap:.4rem; }
+  .legend i{ width:9px; height:9px; border-radius:3px; }
+  .legend .c i{ background:var(--cov); }
+  .legend .p i{ background:var(--pat); }
 
-  .cover-bar{
-    display:flex; height:14px; border-radius:999px; overflow:hidden;
-    background:var(--line); margin-bottom:.9rem;
+  .rows{ margin:0; }
+  .row{ display:flex; justify-content:space-between; gap:1rem; padding:.6rem 0; border-top:1px solid var(--line); font-size:.88rem; }
+  .row dt{ color:var(--muted); }
+  .row dd{ margin:0; font-weight:600; font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap; }
+  .row.total{ border-top:2px solid var(--line-strong); font-size:.95rem; }
+  .row.total dt{ color:var(--text); font-weight:700; }
+  .row.total dd{ color:var(--cov); font-weight:800; }
+  .note{ margin:0 0 1rem; padding:.75rem .9rem; background:var(--cov-soft); color:var(--cov); border-radius:10px; font-size:.85rem; font-weight:600; }
+
+  .copy{
+    width:100%; margin-top:1.1rem; padding:.8rem 1rem; border-radius:12px; cursor:pointer;
+    background:var(--ink); color:var(--on-ink); border:1px solid var(--ink);
+    font-size:.9rem; font-weight:700; transition:opacity .15s, transform .15s;
   }
-  .cover-bar .seg-cov{ background:linear-gradient(90deg, var(--teal), #17847a); transition:width .4s ease; }
-  .cover-bar .seg-pat{ background:linear-gradient(90deg, var(--amber), #c9821a); transition:width .4s ease; }
+  .copy:hover{ opacity:.9; }
+  .copy:active{ transform:scale(.99); }
+  .fade{ animation:fadeIn .2s ease; }
+  @keyframes fadeIn{ from{ opacity:.4; } to{ opacity:1; } }
 
-  .legend{ display:flex; gap:1rem; font-size:.72rem; color:var(--muted); margin-bottom:1rem; flex-wrap:wrap; }
-  .legend span{ display:inline-flex; align-items:center; gap:.35rem; }
-  .legend i{ width:9px; height:9px; border-radius:50%; display:inline-block; }
-  .legend .c1 i{ background:var(--teal); }
-  .legend .c2 i{ background:var(--amber); }
-
-  .result-rows{ display:grid; gap:.55rem; }
-  .result-row{
-    display:flex; justify-content:space-between; align-items:baseline;
-    font-size:.85rem; color:var(--muted);
-  }
-  .result-row .val{ font-family:var(--mono); color:var(--text); font-weight:500; }
-  .result-row.total{
-    margin-top:.4rem; padding-top:.7rem;
-    border-top:1px solid var(--line);
-    font-size:.95rem; color:var(--text); font-weight:600;
-  }
-  .result-row.total .val{ color:var(--teal); font-size:1.05rem; }
-  .result-row.payable .val{ color:var(--amber); }
-
-  .empty-note{
-    color:var(--muted); font-size:.82rem; text-align:center; padding:.5rem 0;
-  }
-
-  /* ---------- toast ---------- */
   #toast{
-    position:fixed; left:50%; bottom:24px; transform:translate(-50%, 20px);
-    background:var(--teal); color:#03211d; font-weight:600; font-size:.85rem;
-    padding:.7rem 1.2rem; border-radius:999px;
-    box-shadow:0 10px 30px -8px rgba(45,212,191,.5);
-    opacity:0; pointer-events:none; transition:all .25s ease;
-    z-index:50;
+    position:fixed; left:50%; bottom:24px; transform:translate(-50%,16px);
+    background:var(--ink); color:var(--on-ink); font-weight:600; font-size:.85rem;
+    padding:.65rem 1.15rem; border-radius:999px; box-shadow:var(--shadow);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:50;
   }
-  #toast.show{ opacity:1; transform:translate(-50%, 0); }
+  #toast.show{ opacity:1; transform:translate(-50%,0); }
+  footer{ margin-top:1.75rem; color:var(--muted); font-size:.78rem; text-align:center; }
 
-  footer{
-    margin-top:1.5rem; color:var(--muted); opacity:.75; font-size:.75rem; text-align:center;
+  @media (max-width:760px){
+    .workspace{ grid-template-columns:1fr; }
+    .result{ position:static; }
+    .topbar{ gap:.75rem; }
+    nav{ order:3; width:100%; justify-content:space-between; }
+    nav a{ flex:1; text-align:center; padding-inline:.5rem; }
+    .chips{ flex-wrap:nowrap; overflow-x:auto; margin-inline:-1rem; padding:0 1rem .25rem; scrollbar-width:none; }
+    .chips::-webkit-scrollbar{ display:none; }
+    .chip{ flex:none; }
+  }
+  @media (prefers-reduced-motion:reduce){ *{ animation:none !important; transition:none !important; } }
+
+  /* ---------- motion & hover effects ---------- */
+  body::before{
+    content:''; position:fixed; inset:-20vmax; z-index:-1; pointer-events:none;
+    background:
+      radial-gradient(40vmax 40vmax at 20% 15%, color-mix(in srgb, var(--cov) 14%, transparent), transparent 70%),
+      radial-gradient(35vmax 35vmax at 85% 70%, color-mix(in srgb, var(--pat) 11%, transparent), transparent 70%);
+    animation:drift 22s ease-in-out infinite alternate;
+  }
+  @keyframes drift{ to{ transform:translate3d(3vmax,-2vmax,0) scale(1.08); } }
+
+  .brand-mark, .brand img{ transition:transform .35s cubic-bezier(.3,1.4,.5,1); }
+  .brand:hover .brand-mark, .brand:hover img{ transform:rotate(-8deg) scale(1.08); }
+
+  nav a{ position:relative; }
+  nav a:not([aria-current])::after{
+    content:''; position:absolute; left:50%; bottom:.3rem; width:0; height:2px; border-radius:2px;
+    background:var(--cov); transition:width .25s ease, left .25s ease;
+  }
+  nav a:not([aria-current]):hover::after{ width:calc(100% - 1.9rem); left:.95rem; }
+
+  .theme-toggle svg{ transition:transform .4s cubic-bezier(.3,1.4,.5,1); }
+  .theme-toggle:hover{ transform:scale(1.07); }
+  .theme-toggle:hover svg{ transform:rotate(25deg); }
+  .theme-toggle:active{ transform:scale(.93); }
+  .theme-toggle{ transition:transform .2s ease, border-color .15s, background .15s; }
+
+  .chip, .copy{ position:relative; overflow:hidden; }
+  .chip{ transition:transform .2s ease, box-shadow .2s ease, border-color .15s, background .15s, color .15s; }
+  .chip b{ transition:transform .3s cubic-bezier(.3,1.5,.5,1), background .15s, color .15s; }
+  .chip:hover{ transform:translateY(-2px); box-shadow:0 8px 18px -10px var(--ink); }
+  .chip:hover b{ transform:scale(1.18) rotate(-10deg); }
+  .chip:active{ transform:translateY(0) scale(.97); }
+  .chip[aria-selected="true"]{ animation:chipPop .35s cubic-bezier(.3,1.5,.5,1); }
+  @keyframes chipPop{ 50%{ transform:scale(1.06); } }
+  .ripple{
+    position:absolute; border-radius:50%; background:currentColor; opacity:.25; pointer-events:none;
+    transform:scale(0); animation:ripple .55s ease-out forwards;
+  }
+  @keyframes ripple{ to{ transform:scale(1); opacity:0; } }
+
+  .card{ transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .card:hover{
+    border-color:var(--line-strong);
+    background-image:radial-gradient(420px circle at var(--mx,50%) var(--my,0%), color-mix(in srgb, var(--cov) 9%, transparent), transparent 60%);
+  }
+  .scheme:not([hidden]){ animation:panelIn .3s ease; }
+  @keyframes panelIn{ from{ opacity:0; transform:translateX(-8px); } }
+
+  .field label{ transition:color .15s; }
+  .field:focus-within label, .input-wrap:focus-within .cur{ color:var(--cov); }
+  .input-wrap .cur{ transition:color .15s; }
+  input[type="number"]:hover{ border-color:var(--line-strong); }
+  .toggle{ transition:border-color .15s, background .15s; }
+  .toggle:hover{ border-color:var(--line-strong); }
+  .toggle .sw::after{ transition:transform .25s cubic-bezier(.3,1.5,.5,1); }
+  .toggle:hover .sw{ box-shadow:0 0 0 4px color-mix(in srgb, var(--cov) 14%, transparent); }
+  .reset{ transition:color .15s, transform .15s; }
+  .reset:hover{ color:var(--cov); transform:translateX(2px); }
+
+  .enter .hero-value{ animation:pop .45s cubic-bezier(.2,.9,.3,1.2); }
+  @keyframes pop{ from{ transform:translateY(8px) scale(.96); opacity:0; } }
+  .enter .legend, .enter .note{ animation:fadeIn .5s ease .15s both; }
+  .enter .row{ animation:rowIn .35s ease both; animation-delay:calc(var(--i,0) * 45ms + 120ms); }
+  @keyframes rowIn{ from{ opacity:0; transform:translateY(6px); } }
+  .row{ border-radius:6px; transition:background .15s, padding .2s, margin .2s; }
+  .row:hover{ background:var(--sunk); padding-inline:.5rem; margin-inline:-.5rem; }
+
+  .split{ transition:height .2s ease; }
+  .split:hover{ height:16px; }
+  .split .c{
+    background:linear-gradient(100deg, var(--cov) 40%, color-mix(in srgb, var(--cov) 55%, #fff) 50%, var(--cov) 60%);
+    background-size:250% 100%; animation:sheen 3.5s linear infinite;
+  }
+  @keyframes sheen{ from{ background-position:150% 0; } to{ background-position:-50% 0; } }
+
+  .copy{ transition:transform .2s ease, box-shadow .2s ease, background .2s, border-color .2s; }
+  .copy::after{
+    content:''; position:absolute; inset:0; pointer-events:none; transform:translateX(-120%);
+    background:linear-gradient(110deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%);
+  }
+  .copy:hover{ transform:translateY(-2px); box-shadow:0 12px 22px -12px var(--ink); opacity:1; }
+  .copy:hover::after{ transform:translateX(120%); transition:transform .7s ease; }
+  .copy:active{ transform:scale(.98); }
+  .copy.done{ background:var(--cov); border-color:var(--cov); color:#fff; }
+
+  /* ---------- round 3: entrance, tilt, glow border, confetti ---------- */
+  @property --ang{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
+  @keyframes spin{ to{ --ang:360deg; } }
+  @keyframes rise{ from{ opacity:0; transform:translateY(18px); } }
+
+  .topbar, .lede, .chips, .inputs, .result{ animation:rise .6s cubic-bezier(.2,.8,.2,1) backwards; }
+  .lede{ animation-delay:.12s; } .chips{ animation-delay:.17s; } .inputs{ animation-delay:.23s; } .result{ animation-delay:.3s; }
+  h1{
+    animation:rise .6s cubic-bezier(.2,.8,.2,1) .07s backwards, titleSheen 7s linear infinite;
+    background:linear-gradient(90deg, var(--text) 35%, var(--cov) 50%, var(--text) 65%);
+    background-size:250% 100%; -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  @keyframes titleSheen{ from{ background-position:150% 0; } to{ background-position:-50% 0; } }
+
+  body::after{
+    content:''; position:fixed; left:0; top:0; width:520px; height:520px; margin:-260px 0 0 -260px;
+    border-radius:50%; pointer-events:none; z-index:-1; opacity:0; transition:transform .3s ease-out, opacity .4s;
+    transform:translate(var(--gx,50vw), var(--gy,30vh));
+    background:radial-gradient(closest-side, color-mix(in srgb, var(--cov) 13%, transparent), transparent);
+  }
+  html.has-pointer body::after{ opacity:1; }
+
+  .result{
+    transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+    transition:transform .15s ease-out, box-shadow .25s, border-color .25s;
+  }
+  .result:hover{ transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-2px); }
+  .result::before{
+    content:''; position:absolute; inset:-1px; border-radius:19px; padding:1.5px; pointer-events:none;
+    background:conic-gradient(from var(--ang), transparent 0 60%, var(--cov), var(--pat), transparent);
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite:xor; mask-composite:exclude;
+    opacity:0; transition:opacity .35s; animation:spin 4s linear infinite;
+  }
+  .result:hover::before, .workspace:focus-within .result::before{ opacity:1; }
+
+  .copy{ translate:var(--tx,0px) var(--ty,0px); }
+  .hero-value{ transform-origin:left center; transition:transform .25s cubic-bezier(.3,1.5,.5,1); }
+  .hero-value:hover{ transform:scale(1.04); }
+  .legend span{ transition:transform .15s ease; cursor:default; }
+  .legend span:hover{ transform:translateY(-2px); }
+  #toast{ transition:opacity .2s, transform .4s cubic-bezier(.3,1.5,.5,1); }
+
+  .result-empty{ border:1.5px dashed var(--line-strong); border-radius:12px; }
+  .result-empty::before{
+    content:''; display:block; width:10px; height:10px; margin:0 auto .9rem; border-radius:50%;
+    background:var(--cov); animation:pulse 1.8s ease-out infinite;
+  }
+  @keyframes pulse{
+    0%{ box-shadow:0 0 0 0 color-mix(in srgb, var(--cov) 55%, transparent); }
+    100%{ box-shadow:0 0 0 14px transparent; }
   }
 
-  @media (max-width:600px){
-    .app-head h1{ font-size:1.15rem; }
-    .btn-row{ flex-direction:column; }
-    button.primary, button.ghost{ flex:1 1 auto; }
+  .conf{
+    position:fixed; width:7px; height:10px; border-radius:2px; pointer-events:none; z-index:60;
+    animation:conf .9s cubic-bezier(.2,.7,.3,1) forwards;
   }
+  @keyframes conf{ to{ transform:translate(var(--x),var(--y)) rotate(var(--r)); opacity:0; } }
 
-  @media (prefers-reduced-motion: reduce){
-    *{ animation:none !important; transition:none !important; }
-  }
 </style>
 </head>
 <body>
+<div class="shell">
 
-<div class="topbar">
-  <div class="brand">
-    <img src="your-logo.png" alt="" class="glow-logo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'brand-mark',textContent:'CS'}))">
-    <div class="brand-text">
-      <strong>CSTools</strong>
-      <span>Coverage &amp; billing calculator</span>
+  <header class="topbar">
+    <div class="brand">
+      <img src="your-logo.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'brand-mark',textContent:'CS'}))">
+      <div class="brand-text"><strong>CSTools</strong><span>Coverage &amp; billing calculator</span></div>
     </div>
-  </div>
-  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light mode" aria-pressed="false" onclick="toggleTheme()">
-    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
-    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-  </button>
+    <nav aria-label="Tools">
+      <a href="index.html" aria-current="page">Calculator</a>
+      <a href="ruvfinder.html">RUV Finder</a>
+      <a href="Misc.html">Miscellaneous</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light mode" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <h1>Coverage calculator</h1>
+    <p class="lede">Choose a scheme and enter the amount. The split updates as you type.</p>
+
+    <div class="chips" id="chips" role="tablist" aria-label="Coverage scheme"></div>
+
+    <div class="workspace">
+      <section class="card inputs" id="inputs" aria-label="Inputs"></section>
+      <section class="card result" aria-label="Result" aria-live="polite"><div id="result"></div></section>
+    </div>
+  </main>
+
+  <footer>CSTools Calculator</footer>
 </div>
-
-<div class="nav-container">
-  <a href="ruvfinder.html" class="nav-button">RUV Finder</a>
-  <a href="Misc.html" class="nav-button">Miscellaneous</a>
-  <a href="index.html" class="nav-button">Calculator</a>
-</div>
-
-<div class="app">
-  <div class="app-head">
-    <h1>Coverage Calculator</h1>
-    <p>Pick a scheme below, enter the amount, and the split updates as you type.</p>
-  </div>
-
-  <div class="scheme-select-wrap">
-    <select id="schemeSelect" aria-label="Select a coverage scheme" onchange="showScheme(this.value)"></select>
-  </div>
-
-  <!-- Scheme 1 -->
-  <div class="scheme" id="scheme1">
-    <p class="scheme-desc">First 7,500 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.</p>
-    <div class="field">
-      <label for="amount1">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount1" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess1()">
-      </div>
-      <div class="field-error" id="amount1-error">Enter a valid, non-negative amount.</div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox" onchange="calculateExcess1()">
-      <label for="discountCheckbox">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme1Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme1Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(1)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 2 -->
-  <div class="scheme" id="scheme2">
-    <p class="scheme-desc">Once the 10,000 outpatient limit is used up, any excess is split 80% Flexicare / 20% patient.</p>
-    <div class="field">
-      <label for="remainingLimit">Remaining limit (0 if none left)</label>
-      <div class="input-wrap">
-        <input type="number" id="remainingLimit" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess2()">
-      </div>
-    </div>
-    <div class="field">
-      <label for="availAmount">Total availed amount</label>
-      <div class="input-wrap">
-        <input type="number" id="availAmount" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess2()">
-      </div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox2" onchange="calculateExcess2()">
-      <label for="discountCheckbox2">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme2Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme2Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(2)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 3 -->
-  <div class="scheme" id="scheme3">
-    <p class="scheme-desc">First 5,000 is fully covered. Anything above that excess is split 50% Flexicare / 50% patient.</p>
-    <div class="field">
-      <label for="amount3">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount3" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess3()">
-      </div>
-    </div>
-    <div id="scheme3Result" class="result-card" role="region" aria-live="polite"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme3Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(3)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 4 -->
-  <div class="scheme" id="scheme4">
-    <p class="scheme-desc">First 2,000 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.</p>
-    <div class="field">
-      <label for="amount4">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount4" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess4()">
-      </div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox4" onchange="calculateExcess4()">
-      <label for="discountCheckbox4">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme4Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme4Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(4)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 5 -->
-  <div class="scheme" id="scheme5">
-    <p class="scheme-desc">First 5,000 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.</p>
-    <div class="field">
-      <label for="amount5">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount5" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess5()">
-      </div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox5" onchange="calculateExcess5()">
-      <label for="discountCheckbox5">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme5Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme5Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(5)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 6: incremental -->
-  <div class="scheme" id="scheme6">
-    <p class="scheme-desc">Incremental fee: 20% of the gross bill after removing room &amp; board, disapproved charges, and any credit memo.</p>
-    <div class="field">
-      <label for="grossBill">Gross hospital bill</label>
-      <div class="input-wrap">
-        <input type="number" id="grossBill" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess6()">
-      </div>
-    </div>
-    <div class="field">
-      <label for="roomBoard">Total room and board</label>
-      <div class="input-wrap">
-        <input type="number" id="roomBoard" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess6()">
-      </div>
-    </div>
-    <div class="field">
-      <label for="disapproved">Disapproved charges</label>
-      <div class="input-wrap">
-        <input type="number" id="disapproved" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess6()">
-      </div>
-    </div>
-    <div class="field">
-      <label for="creditMemo">Credit memo (if any)</label>
-      <div class="input-wrap">
-        <input type="number" id="creditMemo" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess6()">
-      </div>
-    </div>
-    <div id="scheme6Result" class="result-card" role="region" aria-live="polite"></div>
-    <div class="btn-row">
-      <button class="primary" onclick="calculateExcess6()">Calculate</button>
-      <button class="ghost" onclick="copyResult('scheme6Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(6)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 7: 50/50 -->
-  <div class="scheme" id="scheme7">
-    <p class="scheme-desc">Straight 50% Flexicare / 50% patient split on the full procedure amount — no excess threshold.</p>
-    <div class="field">
-      <label for="amount7">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount7" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess7()">
-      </div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox7" onchange="calculateExcess7()">
-      <label for="discountCheckbox7">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme7Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme7Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(7)">Reset</button>
-    </div>
-  </div>
-
-  <!-- Scheme 8: 70/30 -->
-  <div class="scheme" id="scheme8">
-    <p class="scheme-desc">Straight 70% Flexicare / 30% patient split on the full procedure amount — no excess threshold.</p>
-    <div class="field">
-      <label for="amount8">Procedure amount</label>
-      <div class="input-wrap">
-        <input type="number" id="amount8" min="0" placeholder="0.00" inputmode="decimal" oninput="calculateExcess8()">
-      </div>
-    </div>
-    <div class="checkbox-row">
-      <input type="checkbox" id="discountCheckbox8" onchange="calculateExcess8()">
-      <label for="discountCheckbox8">Apply Senior / PWD discount (20%)</label>
-    </div>
-    <div id="scheme8Result" class="result-card"></div>
-    <div class="btn-row">
-      <button class="ghost" onclick="copyResult('scheme8Result')">Copy result</button>
-      <button class="ghost" onclick="resetScheme(8)">Reset</button>
-    </div>
-  </div>
-
-</div>
-
-<footer>CSTools Calculator</footer>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
+  /* kind: excess = first T covered, rest split | limit = remaining limit then split | flat = straight split | incr = incremental fee */
   const SCHEMES = [
-    { id:'scheme1', label:'7,500 Excess 70/30' },
-    { id:'scheme2', label:'10k OP Limit 80/20' },
-    { id:'scheme3', label:'5,000 Excess 50/50' },
-    { id:'scheme4', label:'2,000 Excess 70/30' },
-    { id:'scheme5', label:'5,000 Excess 70/30' },
-    { id:'scheme6', label:'Incremental Fee' },
-    { id:'scheme7', label:'50/50 Sharing' },
-    { id:'scheme8', label:'70/30 Sharing' },
+    { name:'7,500 Excess 70/30', kind:'excess', t:7500,  f:.7, disc:1, desc:'First 7,500 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.', fields:[['amount','Procedure amount']] },
+    { name:'10k OP Limit 80/20', kind:'limit',             f:.8, disc:1, desc:'Once the 10,000 outpatient limit is used up, any excess is split 80% Flexicare / 20% patient.', fields:[['limit','Remaining limit (0 if none left)'],['amount','Total availed amount']] },
+    { name:'5,000 Excess 50/50', kind:'excess', t:5000,  f:.5, disc:0, desc:'First 5,000 is fully covered. Anything above that excess is split 50% Flexicare / 50% patient.', fields:[['amount','Procedure amount']] },
+    { name:'2,000 Excess 70/30', kind:'excess', t:2000,  f:.7, disc:1, desc:'First 2,000 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.', fields:[['amount','Procedure amount']] },
+    { name:'5,000 Excess 70/30', kind:'excess', t:5000,  f:.7, disc:1, desc:'First 5,000 is fully covered. Anything above that excess is split 70% Flexicare / 30% patient.', fields:[['amount','Procedure amount']] },
+    { name:'Incremental Fee',    kind:'incr',                          desc:'Incremental fee: 20% of the gross bill after removing room & board, disapproved charges, and any credit memo.', fields:[['gross','Gross hospital bill'],['room','Total room and board'],['dis','Disapproved charges'],['credit','Credit memo (if any)']] },
+    { name:'50/50 Sharing',      kind:'flat',              f:.5, disc:1, desc:'Straight 50% Flexicare / 50% patient split on the full procedure amount, with no excess threshold.', fields:[['amount','Procedure amount']] },
+    { name:'70/30 Sharing',      kind:'flat',              f:.7, disc:1, desc:'Straight 70% Flexicare / 30% patient split on the full procedure amount, with no excess threshold.', fields:[['amount','Procedure amount']] },
   ];
 
-  function populateSchemeSelect(){
-    const select = document.getElementById('schemeSelect');
+  const $ = id => document.getElementById(id);
+  const fmt = n => (isNaN(n) ? 0 : n).toLocaleString('en-PH', { minimumFractionDigits:2, maximumFractionDigits:2 });
+  const fmt0 = n => n.toLocaleString('en-PH');
+  let active = 0, copyText = '', shown = false, shownScheme = -1, lastHero = 0, lastBar = 0;
+
+  /* ---------- build UI ---------- */
+  function build(){
+    const chips = $('chips'), inputs = $('inputs');
     SCHEMES.forEach((s, i) => {
-      const opt = document.createElement('option');
-      opt.value = s.id;
-      opt.textContent = `Scheme ${i+1}: ${s.label}`;
-      select.appendChild(opt);
+      const b = document.createElement('button');
+      b.className = 'chip'; b.type = 'button'; b.setAttribute('role','tab'); b.id = 'chip' + i;
+      b.innerHTML = `<b>${i+1}</b>${s.name}`;
+      b.onclick = () => select(i);
+      chips.appendChild(b);
+
+      const d = document.createElement('div');
+      d.className = 'scheme'; d.id = 'scheme' + i; d.hidden = true; d.setAttribute('role','tabpanel');
+      d.setAttribute('aria-labelledby','chip' + i);
+      d.innerHTML = `<h2 class="scheme-title">${s.name}</h2><p class="scheme-desc">${s.desc}</p>` +
+        s.fields.map(([k, label]) => `
+          <div class="field"><label for="s${i}-${k}">${label}</label>
+            <div class="input-wrap"><span class="cur">₱</span>
+              <input type="number" id="s${i}-${k}" min="0" step="any" placeholder="0.00" inputmode="decimal"></div></div>`).join('') +
+        (s.disc ? `<label class="toggle"><input type="checkbox" id="s${i}-disc"><span class="sw"></span><span class="t">Apply Senior / PWD discount (20%)</span></label>` : '') +
+        `<button type="button" class="reset">Clear inputs</button>`;
+      d.querySelectorAll('input').forEach(el => el.addEventListener('input', render));
+      d.querySelector('.reset').onclick = () => {
+        d.querySelectorAll('input[type=number]').forEach(x => x.value = '');
+        d.querySelectorAll('input[type=checkbox]').forEach(x => x.checked = false);
+        render();
+      };
+      inputs.appendChild(d);
     });
   }
 
-  function showScheme(id){
-    document.querySelectorAll('.scheme').forEach(div => div.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
-    const select = document.getElementById('schemeSelect');
-    if (select.value !== id) select.value = id;
+  function select(i){
+    active = i;
+    SCHEMES.forEach((_, n) => {
+      $('scheme' + n).hidden = n !== i;
+      $('chip' + n).setAttribute('aria-selected', n === i);
+    });
+    try{ localStorage.setItem('cstools-scheme', i); }catch(e){}
+    render();
   }
 
-  const resultTexts = {};
+  /* ---------- calculation (returns null when there is nothing to show) ---------- */
+  function compute(i){
+    const s = SCHEMES[i];
+    const num = k => parseFloat($(`s${i}-${k}`).value) || 0;
+    const withDisc = s.disc && $(`s${i}-disc`).checked;
+    const p = Math.round((s.f || 0) * 100), q = 100 - p;
+    const rows = [];
 
-  function fmt(n){
-    if (isNaN(n)) n = 0;
-    return n.toLocaleString('en-PH', { minimumFractionDigits:2, maximumFractionDigits:2 });
-  }
+    if (s.kind === 'incr'){
+      const gross = num('gross');
+      if (gross <= 0) return null;
+      const net = gross - num('room') - num('dis') - num('credit');
+      const fee = net * 0.20;
+      rows.push(['Gross hospital bill', fmt(gross)], ['Less room & board', '−' + fmt(num('room'))],
+        ['Less disapproved charges', '−' + fmt(num('dis'))], ['Less credit memo', '−' + fmt(num('credit'))],
+        ['Net amount', fmt(net), 'total']);
+      return { title:s.name, heroLabel:'Incremental fee (20% of net)', hero:fee, rows, bar:null };
+    }
 
-  function buildCopyText(title, lines){
-    const maxLabel = Math.max(...lines.map(l => l[0].length));
-    return lines.map(([label, value]) => `${(label + ':').padEnd(maxLabel + 2)}${value}`).join('\n');
-  }
+    const amt = num('amount');
+    if (amt <= 0) return null;
+    let excess, flex, pat, covered;
 
-  function flashResult(el){
-    el.classList.remove('show');
-    void el.offsetWidth; // reflow to restart animation
-    el.classList.add('show');
-  }
-
-  function coverBar(covPct, patPct){
-    return `
-      <div class="cover-bar">
-        <div class="seg-cov" style="width:${covPct}%"></div>
-        <div class="seg-pat" style="width:${patPct}%"></div>
-      </div>
-      <div class="legend">
-        <span class="c1"><i></i>Flexicare share</span>
-        <span class="c2"><i></i>Patient share</span>
-      </div>`;
-  }
-
-  function row(label, value, cls=''){
-    return `<div class="result-row ${cls}"><span>${label}</span><span class="val">${value}</span></div>`;
-  }
-
-  function showToast(msg){
-    const t = document.getElementById('toast');
-    t.textContent = msg;
-    t.classList.add('show');
-    clearTimeout(showToast._tid);
-    showToast._tid = setTimeout(() => t.classList.remove('show'), 1800);
-  }
-
-  function copyToClipboard(text){
-    return new Promise((resolve, reject) => {
-      if (navigator.clipboard && window.isSecureContext){
-        navigator.clipboard.writeText(text).then(resolve).catch(() => legacyCopy(text, resolve, reject));
-      } else {
-        legacyCopy(text, resolve, reject);
+    if (s.kind === 'limit'){
+      const limit = num('limit');
+      if (amt <= limit){
+        return { title:s.name, heroLabel:'Final patient payable', hero:0, rows:[], bar:null,
+                 note:'Fully within the remaining limit. No excess and no patient share.' };
       }
-    });
-  }
-
-  function legacyCopy(text, resolve, reject){
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.top = '-9999px';
-    ta.style.left = '-9999px';
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    ta.setSelectionRange(0, text.length);
-    try {
-      const ok = document.execCommand('copy');
-      document.body.removeChild(ta);
-      ok ? resolve() : reject(new Error('execCommand copy failed'));
-    } catch (err){
-      document.body.removeChild(ta);
-      reject(err);
+      excess = amt - limit; flex = excess * s.f; pat = excess * (1 - s.f); covered = limit + flex;
+      rows.push(['Excess from remaining limit', fmt(excess)]);
+    } else if (s.kind === 'excess'){
+      excess = Math.max(amt - s.t, 0); flex = excess * s.f; pat = excess * (1 - s.f);
+      covered = Math.min(amt, s.t) + flex;
+      rows.push([`Excess above ${fmt0(s.t)}`, fmt(excess)]);
+    } else {
+      flex = amt * s.f; pat = amt * (1 - s.f); covered = flex;
     }
-  }
 
-  function copyResult(id){
-    const text = (resultTexts[id] || '').trim();
-    if (!text){ showToast('Nothing to copy yet'); return; }
-    copyToClipboard(text).then(() => showToast('Result copied'))
-      .catch(() => showToast('Could not copy — select the text manually'));
-  }
-
-  function resetScheme(n){
-    const el = document.getElementById('scheme' + n);
-    el.querySelectorAll('input[type="number"]').forEach(i => i.value = '');
-    el.querySelectorAll('input[type="checkbox"]').forEach(c => c.checked = false);
-    const result = document.getElementById('scheme' + n + 'Result');
-    result.classList.remove('show');
-    result.innerHTML = '';
-    resultTexts[result.id] = '';
-  }
-
-  /* ---------- Scheme 1 ---------- */
-  function calculateExcess1(){
-    const val = parseFloat(document.getElementById('amount1').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox').checked;
-    const out = document.getElementById('scheme1Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const excess = val > 7500 ? val - 7500 : 0;
-    const flexicare70 = excess * 0.70;
-    const patient30 = excess * 0.30;
-    let discount = 0, payable = patient30;
-    if (withDiscount){
-      discount = val * 0.20;
-      payable = patient30 > discount ? patient30 - discount : 0;
+    rows.push([`${p}% Flexicare share`, fmt(flex)], [`${q}% patient share`, fmt(pat)]);
+    let payable = pat;
+    if (withDisc){
+      const disc = amt * 0.20;
+      payable = pat > disc ? pat - disc : 0;
+      rows.push(['Senior/PWD discount (20% of amount)', '−' + fmt(disc)]);
     }
-    const covered = 7500 + flexicare70;
+    rows.push([s.kind === 'flat' ? 'Total covered by Flexicare' : 'Total covered', fmt(covered), 'total']);
     const total = covered + payable;
-    const covPct = total ? (covered/total*100) : 100;
-
-    const lines = [
-      ['Excess above 7,500', fmt(excess)],
-      ['70% Flexicare share', fmt(flexicare70)],
-      ['30% patient share', fmt(patient30)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered', fmt(covered)]);
-    resultTexts[out.id] = buildCopyText('Scheme 1: 7,500 Excess 70/30', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('Excess above 7,500', fmt(excess)) +
-      row('70% Flexicare share', fmt(flexicare70)) +
-      row('30% patient share', fmt(patient30)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered', fmt(covered), 'total') +
-      '</div>';
-    flashResult(out);
+    const covPct = total ? covered / total * 100 : 100;
+    return { title:s.name, heroLabel:'Final patient payable', hero:payable, rows, bar:covPct };
   }
 
-  /* ---------- Scheme 2 ---------- */
-  function calculateExcess2(){
-    const limit = parseFloat(document.getElementById('remainingLimit').value) || 0;
-    const avail = parseFloat(document.getElementById('availAmount').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox2')?.checked;
-    const out = document.getElementById('scheme2Result');
-    if (avail <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    if (avail <= limit){
-      out.innerHTML = '<p class="empty-note">Fully within the remaining limit — no excess and no patient share.</p>';
-      resultTexts[out.id] = 'Fully within the remaining limit — no excess and no patient share.';
-      flashResult(out);
+  /* ---------- render ---------- */
+  function render(){
+    const r = compute(active), out = $('result');
+    if (!r){
+      copyText = ''; shown = false; lastHero = 0; lastBar = 0;
+      out.innerHTML = '<div class="result-empty">Enter an amount to see the split.</div>';
       return;
     }
+    const lines = [...r.rows.map(x => [x[0], x[1]]), [r.heroLabel, fmt(r.hero)]];
+    const w = Math.max(...lines.map(l => l[0].length));
+    copyText = r.title + '\n' + lines.map(([a, b]) => (a + ':').padEnd(w + 2) + b).join('\n');
 
-    const excess = avail - limit;
-    const flexicare80 = excess * 0.80;
-    const patient20 = excess * 0.20;
-    let discount = 0, payable = patient20;
-    if (withDiscount){
-      discount = avail * 0.20;
-      payable = patient20 > discount ? patient20 - discount : 0;
-    }
-    const covered = limit + flexicare80;
-    const total = covered + payable;
-    const covPct = total ? (covered/total*100) : 100;
-
-    const lines = [
-      ['Excess from remaining limit', fmt(excess)],
-      ['80% Flexicare share', fmt(flexicare80)],
-      ['20% patient share', fmt(patient20)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered', fmt(covered)]);
-    resultTexts[out.id] = buildCopyText('Scheme 2: 10k OP Limit 80/20', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('Excess from remaining limit', fmt(excess)) +
-      row('80% Flexicare share', fmt(flexicare80)) +
-      row('20% patient share', fmt(patient20)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered', fmt(covered), 'total') +
-      '</div>';
-    flashResult(out);
+    out.innerHTML =
+      `<div class="hero-label">${r.heroLabel}</div>` +
+      `<div class="hero-value"><small>₱</small><span id="heroNum">${fmt(r.hero)}</span></div>` +
+      (r.note ? `<p class="note">${r.note}</p>` : '') +
+      (r.bar !== null ? `<div class="split" role="img" aria-label="Flexicare ${r.bar.toFixed(0)}% of total, patient ${(100 - r.bar).toFixed(0)}%"><i class="c" style="width:${r.bar}%"></i><i class="p" style="width:${100 - r.bar}%"></i></div>
+         <div class="legend"><span class="c"><i></i>Flexicare share</span><span class="p"><i></i>Patient share</span></div>` : '') +
+      (r.rows.length ? '<dl class="rows">' + r.rows.map(([a, b, c], n) => `<div class="row ${c || ''}" style="--i:${n}"><dt>${a}</dt><dd>${b}</dd></div>`).join('') + '</dl>' : '') +
+      '<button type="button" class="copy" id="copyBtn">Copy result</button>';
+    const fresh = !shown || shownScheme !== active;
+    out.classList.remove('enter');
+    if (fresh){ void out.offsetWidth; out.classList.add('enter'); }
+    const bc = out.querySelector('.split .c'), bp = out.querySelector('.split .p');
+    if (bc){
+      const from = fresh ? 0 : lastBar;
+      bc.style.width = from + '%'; bp.style.width = (100 - from) + '%';
+      void bc.offsetWidth;
+      bc.style.width = r.bar + '%'; bp.style.width = (100 - r.bar) + '%';
+      lastBar = r.bar;
+    } else lastBar = 0;
+    countUp($('heroNum'), fresh ? 0 : lastHero, r.hero);
+    lastHero = r.hero; shown = true; shownScheme = active;
+    $('copyBtn').onclick = copyResult;
   }
 
-  /* ---------- Scheme 3 ---------- */
-  function calculateExcess3(){
-    const val = parseFloat(document.getElementById('amount3').value) || 0;
-    const out = document.getElementById('scheme3Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const excess = val > 5000 ? val - 5000 : 0;
-    const patientShare = excess * 0.5;
-    const covered = 5000 + excess * 0.5;
-    const total = covered + patientShare;
-    const covPct = total ? (covered/total*100) : 100;
-
-    const lines = [
-      ['Excess above 5,000', fmt(excess)],
-      ['50% patient share', fmt(patientShare)],
-      ['Total covered (limit + 50% of excess)', fmt(covered)],
-    ];
-    resultTexts[out.id] = buildCopyText('Scheme 3: 5,000 Excess 50/50', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('Excess above 5,000', fmt(excess)) +
-      row('50% patient share', fmt(patientShare), 'payable') +
-      row('Total covered (limit + 50% of excess)', fmt(covered), 'total') +
-      '</div>';
-    flashResult(out);
+  function countUp(el, from, to){
+    cancelAnimationFrame(countUp._r);
+    if (from === to || matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent = fmt(to); return; }
+    const t0 = performance.now(), dur = 450;
+    (function step(t){
+      const k = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(from + (to - from) * e);
+      if (k < 1) countUp._r = requestAnimationFrame(step);
+    })(t0);
   }
 
-  /* ---------- Scheme 4 ---------- */
-  function calculateExcess4(){
-    const val = parseFloat(document.getElementById('amount4').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox4')?.checked;
-    const out = document.getElementById('scheme4Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const excess = val > 2000 ? val - 2000 : 0;
-    const flexicare70 = excess * 0.70;
-    const patient30 = excess * 0.30;
-    let discount = 0, payable = patient30;
-    if (withDiscount){
-      discount = val * 0.20;
-      payable = patient30 > discount ? patient30 - discount : 0;
-    }
-    const covered = 2000 + flexicare70;
-    const total = covered + payable;
-    const covPct = total ? (covered/total*100) : 100;
-
-    const lines = [
-      ['Excess above 2,000', fmt(excess)],
-      ['70% Flexicare share', fmt(flexicare70)],
-      ['30% patient share', fmt(patient30)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered', fmt(covered)]);
-    resultTexts[out.id] = buildCopyText('Scheme 4: 2,000 Excess 70/30', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('Excess above 2,000', fmt(excess)) +
-      row('70% Flexicare share', fmt(flexicare70)) +
-      row('30% patient share', fmt(patient30)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered', fmt(covered), 'total') +
-      '</div>';
-    flashResult(out);
+  /* ---------- copy + toast ---------- */
+  function toast(msg){
+    const t = $('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 1800);
+  }
+  function legacyCopy(text){
+    return new Promise((res, rej) => {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly',''); ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px';
+      document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+      try{ const ok = document.execCommand('copy'); document.body.removeChild(ta); ok ? res() : rej(); }
+      catch(e){ document.body.removeChild(ta); rej(e); }
+    });
+  }
+  function copyResult(){
+    const text = copyText.trim();
+    if (!text){ toast('Nothing to copy yet'); return; }
+    const p = (navigator.clipboard && window.isSecureContext)
+      ? navigator.clipboard.writeText(text).catch(() => legacyCopy(text)) : legacyCopy(text);
+    p.then(() => {
+      toast('Result copied'); burst($('copyBtn'));
+      const b = $('copyBtn');
+      if (b){ b.textContent = 'Copied'; b.classList.add('done');
+        setTimeout(() => { const x = $('copyBtn'); if (x){ x.textContent = 'Copy result'; x.classList.remove('done'); } }, 1400); }
+    }).catch(() => toast('Could not copy. Select the text manually.'));
   }
 
-  /* ---------- Scheme 5 ---------- */
-  function calculateExcess5(){
-    const val = parseFloat(document.getElementById('amount5').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox5')?.checked;
-    const out = document.getElementById('scheme5Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const excess = val > 5000 ? val - 5000 : 0;
-    const flexicare70 = excess * 0.70;
-    const patient30 = excess * 0.30;
-    let discount = 0, payable = patient30;
-    if (withDiscount){
-      discount = val * 0.20;
-      payable = patient30 > discount ? patient30 - discount : 0;
-    }
-    const covered = 5000 + flexicare70;
-    const total = covered + payable;
-    const covPct = total ? (covered/total*100) : 100;
-
-    const lines = [
-      ['Excess above 5,000', fmt(excess)],
-      ['70% Flexicare share', fmt(flexicare70)],
-      ['30% patient share', fmt(patient30)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered', fmt(covered)]);
-    resultTexts[out.id] = buildCopyText('Scheme 5: 5,000 Excess 70/30', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('Excess above 5,000', fmt(excess)) +
-      row('70% Flexicare share', fmt(flexicare70)) +
-      row('30% patient share', fmt(patient30)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered', fmt(covered), 'total') +
-      '</div>';
-    flashResult(out);
+  /* ---------- theme ---------- */
+  function syncTheme(){
+    $('themeToggle').setAttribute('aria-pressed', document.documentElement.getAttribute('data-theme') === 'dark');
   }
-
-  /* ---------- Scheme 6: incremental ---------- */
-  function calculateExcess6(){
-    const gross = parseFloat(document.getElementById('grossBill').value) || 0;
-    const room = parseFloat(document.getElementById('roomBoard').value) || 0;
-    const dis = parseFloat(document.getElementById('disapproved').value) || 0;
-    const credit = parseFloat(document.getElementById('creditMemo').value) || 0;
-    const out = document.getElementById('scheme6Result');
-    if (gross <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const net = gross - room - dis - credit;
-    const fee = net * 0.20;
-
-    const lines = [
-      ['Gross hospital bill', fmt(gross)],
-      ['Less room & board', '-' + fmt(room)],
-      ['Less disapproved charges', '-' + fmt(dis)],
-      ['Less credit memo', '-' + fmt(credit)],
-      ['Net amount', fmt(net)],
-      ['Incremental fee (20% of net)', fmt(fee)],
-    ];
-    resultTexts[out.id] = buildCopyText('Scheme 6: Incremental Fee', lines);
-
-    out.innerHTML = '<div class="result-rows">' +
-      row('Gross hospital bill', fmt(gross)) +
-      row('Less room & board', '−' + fmt(room)) +
-      row('Less disapproved charges', '−' + fmt(dis)) +
-      row('Less credit memo', '−' + fmt(credit)) +
-      row('Net amount', fmt(net), 'total') +
-      row('Incremental fee (20% of net)', fmt(fee), 'payable') +
-      '</div>';
-    flashResult(out);
-  }
-
-  /* ---------- Scheme 7: 50/50 ---------- */
-  function calculateExcess7(){
-    const val = parseFloat(document.getElementById('amount7').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox7')?.checked;
-    const out = document.getElementById('scheme7Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const flexicare50 = val * 0.50;
-    const patient50 = val * 0.50;
-    let discount = 0, payable = patient50;
-    if (withDiscount){
-      discount = val * 0.20;
-      payable = patient50 > discount ? patient50 - discount : 0;
-    }
-    const total = flexicare50 + payable;
-    const covPct = total ? (flexicare50/total*100) : 100;
-
-    const lines = [
-      ['50% Flexicare share', fmt(flexicare50)],
-      ['50% patient share', fmt(patient50)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered by Flexicare', fmt(flexicare50)]);
-    resultTexts[out.id] = buildCopyText('Scheme 7: 50/50 Sharing', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('50% Flexicare share', fmt(flexicare50)) +
-      row('50% patient share', fmt(patient50)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered by Flexicare', fmt(flexicare50), 'total') +
-      '</div>';
-    flashResult(out);
-  }
-
-  /* ---------- Scheme 8: 70/30 ---------- */
-  function calculateExcess8(){
-    const val = parseFloat(document.getElementById('amount8').value) || 0;
-    const withDiscount = document.getElementById('discountCheckbox8')?.checked;
-    const out = document.getElementById('scheme8Result');
-    if (val <= 0){ out.classList.remove('show'); out.innerHTML=''; resultTexts[out.id]=''; return; }
-
-    const flexicare70 = val * 0.70;
-    const patient30 = val * 0.30;
-    let discount = 0, payable = patient30;
-    if (withDiscount){
-      discount = val * 0.20;
-      payable = patient30 > discount ? patient30 - discount : 0;
-    }
-    const total = flexicare70 + payable;
-    const covPct = total ? (flexicare70/total*100) : 100;
-
-    const lines = [
-      ['70% Flexicare share', fmt(flexicare70)],
-      ['30% patient share', fmt(patient30)],
-    ];
-    if (withDiscount) lines.push(['Senior/PWD discount (20% of amount)', '-' + fmt(discount)]);
-    lines.push(['Final patient payable', fmt(payable)], ['Total covered by Flexicare', fmt(flexicare70)]);
-    resultTexts[out.id] = buildCopyText('Scheme 8: 70/30 Sharing', lines);
-
-    out.innerHTML = coverBar(covPct, 100-covPct) +
-      '<div class="result-rows">' +
-      row('70% Flexicare share', fmt(flexicare70)) +
-      row('30% patient share', fmt(patient30)) +
-      (withDiscount ? row('Senior/PWD discount (20% of amount)', '−' + fmt(discount)) : '') +
-      row('Final patient payable', fmt(payable), 'payable') +
-      row('Total covered by Flexicare', fmt(flexicare70), 'total') +
-      '</div>';
-    flashResult(out);
-  }
-
-  function toggleTheme(){
-    const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-    const next = current === 'light' ? 'dark' : 'light';
+  $('themeToggle').onclick = () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('cstools-theme', next);
-    const btn = document.getElementById('themeToggle');
-    if (btn) btn.setAttribute('aria-pressed', next === 'light' ? 'true' : 'false');
-  }
-  (function syncThemeButton(){
-    const btn = document.getElementById('themeToggle');
-    if (btn) btn.setAttribute('aria-pressed', document.documentElement.getAttribute('data-theme') === 'light' ? 'true' : 'false');
-  })();
+    try{ localStorage.setItem('cstools-theme', next); }catch(e){}
+    syncTheme();
+  };
 
-  populateSchemeSelect();
-  showScheme('scheme1');
+  document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
+    const b = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - b.left) + 'px'); c.style.setProperty('--my', (e.clientY - b.top) + 'px');
+  }));
+  document.addEventListener('pointerdown', e => {
+    const t = e.target.closest('.chip,.copy'); if (!t) return;
+    const b = t.getBoundingClientRect(), d = Math.max(b.width, b.height) * 2, r = document.createElement('span');
+    r.className = 'ripple';
+    r.style.cssText = `width:${d}px;height:${d}px;left:${e.clientX - b.left - d/2}px;top:${e.clientY - b.top - d/2}px`;
+    t.appendChild(r); setTimeout(() => r.remove(), 600);
+  });
+
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+  function burst(btn){
+    if (RM || !btn) return;
+    const b = btn.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+    const cols = ['var(--cov)', 'var(--pat)', 'var(--ink)'];
+    for (let i = 0; i < 18; i++){
+      const el = document.createElement('span'), a = Math.random() * Math.PI * 2, d = 50 + Math.random() * 80;
+      el.className = 'conf';
+      el.style.cssText = `left:${cx}px;top:${cy}px;background:${cols[i % 3]};` +
+        `--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d - 30}px;--r:${Math.random() * 720 - 360}deg`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 950);
+    }
+  }
+
+  if (FINE && !RM){
+    document.documentElement.classList.add('has-pointer');
+    let raf = 0;
+    document.addEventListener('pointermove', e => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const r = document.documentElement.style;
+        r.setProperty('--gx', e.clientX + 'px'); r.setProperty('--gy', e.clientY + 'px');
+      });
+      const m = e.target.closest('.copy');
+      if (m){
+        const b = m.getBoundingClientRect();
+        m.style.setProperty('--tx', ((e.clientX - b.left - b.width / 2) * .12) + 'px');
+        m.style.setProperty('--ty', ((e.clientY - b.top - b.height / 2) * .25) + 'px');
+      }
+    });
+    document.addEventListener('pointerout', e => {
+      const m = e.target.closest && e.target.closest('.copy');
+      if (m && !m.contains(e.relatedTarget)){ m.style.setProperty('--tx', '0px'); m.style.setProperty('--ty', '0px'); }
+    });
+    const res = document.querySelector('.result');
+    res.addEventListener('pointermove', e => {
+      const b = res.getBoundingClientRect();
+      res.style.setProperty('--ry', (((e.clientX - b.left) / b.width - .5) * 6) + 'deg');
+      res.style.setProperty('--rx', (((e.clientY - b.top) / b.height - .5) * -6) + 'deg');
+    });
+    res.addEventListener('pointerleave', () => { res.style.setProperty('--rx', '0deg'); res.style.setProperty('--ry', '0deg'); });
+  }
+
+  build(); syncTheme();
+  let start = 0;
+  try{ const s = parseInt(localStorage.getItem('cstools-scheme'), 10); if (s >= 0 && s < SCHEMES.length) start = s; }catch(e){}
+  select(start);
 </script>
 </body>
 </html>
